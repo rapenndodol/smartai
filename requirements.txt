@@ -4,3 +4,4 @@ joblib==1.6.0
 fastapi
 uvicorn
 pydantic
+a2wsgi
