@@ -1,0 +1,152 @@
+==============================================================================
+LAPORAN EVALUASI MODEL - SMART ENVIRONMENT CLASSIFICATION
+==============================================================================
+Waktu pelatihan : 2026-12-03 14:33:55
+Dataset         : dataset_smart_environment.csv
+
+------------------------------------------------------------------------------
+1. INFORMASI DATASET
+------------------------------------------------------------------------------
+Jumlah baris    : 1500
+Jumlah kolom    : 4
+Kolom           : temperature, humidity, air_quality_ppm, condition
+Fitur (X)       : temperature, humidity, air_quality_ppm
+Target (y)      : condition
+
+Tipe data:
+  - temperature       : float64
+  - humidity          : float64
+  - air_quality_ppm   : int64
+  - condition         : str
+
+Pemeriksaan missing values:
+  - temperature       : 0 missing value (OK)
+  - humidity          : 0 missing value (OK)
+  - air_quality_ppm   : 0 missing value (OK)
+  - condition         : 0 missing value (OK)
+Total missing values: 0
+Jumlah data duplikat: 1
+
+Distribusi kelas target:
+  - Nyaman         :  500 data (33.3%)
+  - Kurang Nyaman  :  500 data (33.3%)
+  - Buruk          :  500 data (33.3%)
+  Total          : 1500 data
+
+Statistik deskriptif fitur:
+                  count    mean     std   min     25%    50%     75%     max  range
+temperature      1500.0   27.73    6.12  15.0   23.30   26.2   30.50    45.0   30.0
+humidity         1500.0   56.68   16.09  20.0   45.78   55.3   66.62    95.0   75.0
+air_quality_ppm  1500.0  414.37  245.63  51.0  226.75  337.0  581.00  1000.0  949.0
+
+------------------------------------------------------------------------------
+2. PEMBAGIAN DATA (TRAIN / TEST)
+------------------------------------------------------------------------------
+Rasio split     : 80% train / 20% test
+random_state    : 42
+stratify        : y (proporsi kelas dijaga)
+Data train      : 1200 baris
+Data test       : 300 baris
+
+Distribusi kelas data train:
+  - Nyaman         : 400
+  - Kurang Nyaman  : 400
+  - Buruk          : 400
+Distribusi kelas data test:
+  - Nyaman         : 100
+  - Kurang Nyaman  : 100
+  - Buruk          : 100
+
+------------------------------------------------------------------------------
+3. HASIL PELATIHAN & EVALUASI MODEL
+------------------------------------------------------------------------------
+
+>>> MODEL: Decision Tree
+Accuracy        : 0.9600 (96.00%)
+Macro F1-Score  : 0.9602
+Classification Report:
+                   precision    recall  f1-score   support
+    
+           Nyaman     0.9794    0.9500    0.9645       100
+    Kurang Nyaman     0.9231    0.9600    0.9412       100
+            Buruk     0.9798    0.9700    0.9749       100
+    
+         accuracy                         0.9600       300
+        macro avg     0.9608    0.9600    0.9602       300
+     weighted avg     0.9608    0.9600    0.9602       300
+Confusion Matrix (baris = aktual, kolom = prediksi):
+                             Nyaman  Kurang Nyaman          Buruk
+    Nyaman                       95              5              0
+    Kurang Nyaman                 2             96              2
+    Buruk                         0              3             97
+------------------------------------------------------------------------------
+
+>>> MODEL: Random Forest
+Accuracy        : 0.9700 (97.00%)
+Macro F1-Score  : 0.9700
+Classification Report:
+                   precision    recall  f1-score   support
+    
+           Nyaman     0.9896    0.9500    0.9694       100
+    Kurang Nyaman     0.9417    0.9700    0.9557       100
+            Buruk     0.9802    0.9900    0.9851       100
+    
+         accuracy                         0.9700       300
+        macro avg     0.9705    0.9700    0.9700       300
+     weighted avg     0.9705    0.9700    0.9700       300
+Confusion Matrix (baris = aktual, kolom = prediksi):
+                             Nyaman  Kurang Nyaman          Buruk
+    Nyaman                       95              5              0
+    Kurang Nyaman                 1             97              2
+    Buruk                         0              1             99
+------------------------------------------------------------------------------
+
+>>> MODEL: KNN
+Accuracy        : 0.9300 (93.00%)
+Macro F1-Score  : 0.9300
+Classification Report:
+                   precision    recall  f1-score   support
+    
+           Nyaman     0.9074    0.9800    0.9423       100
+    Kurang Nyaman     0.8990    0.8900    0.8945       100
+            Buruk     0.9892    0.9200    0.9534       100
+    
+         accuracy                         0.9300       300
+        macro avg     0.9319    0.9300    0.9300       300
+     weighted avg     0.9319    0.9300    0.9300       300
+Confusion Matrix (baris = aktual, kolom = prediksi):
+                             Nyaman  Kurang Nyaman          Buruk
+    Nyaman                       98              2              0
+    Kurang Nyaman                10             89              1
+    Buruk                         0              8             92
+------------------------------------------------------------------------------
+
+------------------------------------------------------------------------------
+4. PERBANDINGAN MODEL
+------------------------------------------------------------------------------
+        Model        Accuracy Macro F1
+Decision Tree 0.9600 (96.00%)   0.9602
+Random Forest 0.9700 (97.00%)   0.9700
+          KNN 0.9300 (93.00%)   0.9300
+
+Model terbaik   : Random Forest
+Alasan          : Macro F1-Score tertinggi (0.9700), accuracy 0.9700 (97.00%).
+
+------------------------------------------------------------------------------
+5. FEATURE IMPORTANCE MODEL TERBAIK
+------------------------------------------------------------------------------
+Sumber perhitungan: feature_importances_ (model berbasis pohon)
+  - air_quality_ppm     : 0.3843
+  - temperature         : 0.3513
+  - humidity            : 0.2644
+
+Fitur paling berpengaruh: air_quality_ppm.
+Catatan: fitur dengan nilai importance lebih tinggi paling berkontribusi
+terhadap keputusan model dalam menentukan kondisi ruangan.
+
+------------------------------------------------------------------------------
+6. FILE OUTPUT
+------------------------------------------------------------------------------
+Model terbaik disimpan : model_environment.joblib
+Laporan evaluasi       : evaluation_report.txt
+Visualisasi            : model_evaluation.png

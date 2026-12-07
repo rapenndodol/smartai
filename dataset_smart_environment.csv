@@ -1,0 +1,1501 @@
+temperature,humidity,air_quality_ppm,condition
+31.5,67.2,759,Buruk
+29.0,20.0,276,Buruk
+25.5,38.9,351,Nyaman
+26.4,45.9,342,Nyaman
+24.4,44.4,306,Nyaman
+27.9,74.4,559,Kurang Nyaman
+30.4,44.4,697,Buruk
+23.1,70.7,201,Kurang Nyaman
+38.4,54.6,527,Buruk
+21.8,54.1,236,Nyaman
+28.7,71.8,427,Kurang Nyaman
+35.8,91.7,841,Buruk
+21.7,54.5,419,Kurang Nyaman
+36.3,75.4,748,Buruk
+25.9,41.3,165,Nyaman
+38.5,57.2,492,Buruk
+40.2,29.8,687,Buruk
+19.3,59.2,126,Kurang Nyaman
+22.7,41.9,327,Nyaman
+25.9,53.8,270,Nyaman
+33.4,65.2,330,Buruk
+27.6,66.5,724,Buruk
+45.0,71.1,569,Buruk
+39.4,37.2,406,Buruk
+39.0,89.0,802,Buruk
+21.9,63.2,332,Nyaman
+42.4,94.8,879,Buruk
+41.4,27.5,673,Buruk
+38.2,80.1,401,Buruk
+25.3,87.4,501,Buruk
+24.9,54.1,846,Buruk
+18.8,44.6,323,Kurang Nyaman
+27.8,86.2,475,Buruk
+26.8,74.6,757,Buruk
+25.2,45.2,255,Nyaman
+21.8,49.7,226,Nyaman
+27.6,61.6,329,Nyaman
+27.1,48.0,313,Nyaman
+23.9,46.8,941,Buruk
+25.9,42.7,260,Nyaman
+38.4,80.6,754,Buruk
+21.8,59.5,318,Nyaman
+24.0,23.9,331,Buruk
+30.1,65.3,501,Kurang Nyaman
+31.9,53.2,689,Buruk
+21.6,44.2,233,Nyaman
+23.6,54.1,289,Nyaman
+22.9,56.7,103,Nyaman
+25.2,39.0,435,Kurang Nyaman
+17.6,35.5,475,Kurang Nyaman
+27.7,56.0,403,Kurang Nyaman
+26.4,56.4,335,Kurang Nyaman
+21.8,41.9,969,Buruk
+27.7,82.1,247,Buruk
+28.9,51.6,148,Kurang Nyaman
+23.7,39.6,588,Kurang Nyaman
+22.3,42.9,227,Nyaman
+24.3,51.9,357,Nyaman
+23.7,60.1,86,Nyaman
+31.6,75.9,467,Kurang Nyaman
+23.1,51.2,644,Kurang Nyaman
+31.4,60.2,79,Kurang Nyaman
+21.3,48.9,318,Nyaman
+26.1,61.0,111,Nyaman
+22.6,32.1,157,Kurang Nyaman
+25.4,47.4,308,Nyaman
+23.9,58.5,288,Nyaman
+27.8,45.0,765,Buruk
+35.5,47.5,102,Buruk
+22.8,55.6,264,Nyaman
+24.3,48.4,171,Nyaman
+31.4,74.9,468,Kurang Nyaman
+26.0,39.3,233,Kurang Nyaman
+24.8,45.3,125,Nyaman
+25.1,41.4,591,Kurang Nyaman
+27.1,86.4,165,Buruk
+25.8,43.9,357,Kurang Nyaman
+31.3,50.5,202,Kurang Nyaman
+24.5,38.6,292,Nyaman
+31.1,79.0,563,Kurang Nyaman
+30.4,67.7,655,Buruk
+21.5,43.7,187,Nyaman
+26.9,41.5,211,Nyaman
+24.1,33.6,330,Kurang Nyaman
+24.4,30.6,180,Kurang Nyaman
+24.5,49.6,217,Nyaman
+18.2,57.5,129,Kurang Nyaman
+28.8,73.7,457,Kurang Nyaman
+23.3,75.2,92,Kurang Nyaman
+29.4,79.3,462,Kurang Nyaman
+21.5,69.9,803,Buruk
+27.1,56.6,67,Nyaman
+25.2,50.2,250,Nyaman
+45.0,82.8,868,Buruk
+26.0,66.3,969,Buruk
+23.9,55.6,348,Nyaman
+24.2,42.2,297,Nyaman
+21.9,60.4,284,Nyaman
+42.7,60.1,624,Buruk
+23.3,41.4,73,Nyaman
+15.0,30.7,403,Kurang Nyaman
+23.4,55.7,531,Kurang Nyaman
+29.3,41.6,651,Buruk
+29.1,40.5,740,Buruk
+22.0,53.1,270,Nyaman
+22.8,59.7,102,Nyaman
+23.2,43.7,78,Nyaman
+34.4,76.0,164,Buruk
+23.4,52.4,171,Nyaman
+30.2,79.2,558,Kurang Nyaman
+27.6,36.8,335,Nyaman
+22.2,85.7,120,Buruk
+22.8,71.3,145,Kurang Nyaman
+24.3,61.6,227,Nyaman
+22.6,60.3,179,Nyaman
+21.8,54.7,313,Nyaman
+22.7,31.5,186,Kurang Nyaman
+21.4,61.8,219,Nyaman
+26.5,41.6,182,Nyaman
+23.8,65.5,725,Buruk
+19.1,39.2,385,Kurang Nyaman
+38.1,85.1,669,Buruk
+33.5,84.9,822,Buruk
+22.0,64.5,314,Nyaman
+22.7,54.9,215,Nyaman
+44.2,54.3,408,Buruk
+22.2,92.9,390,Buruk
+23.5,76.6,311,Kurang Nyaman
+44.3,36.7,510,Buruk
+22.7,55.2,343,Nyaman
+36.6,64.7,424,Buruk
+23.4,63.3,68,Nyaman
+30.1,70.4,877,Buruk
+39.7,26.3,884,Buruk
+31.2,61.9,227,Kurang Nyaman
+22.3,51.3,205,Nyaman
+26.3,47.6,313,Nyaman
+24.3,43.7,258,Nyaman
+17.9,36.4,479,Kurang Nyaman
+24.3,50.4,337,Nyaman
+33.8,39.8,403,Buruk
+26.1,61.6,125,Nyaman
+37.5,25.0,951,Buruk
+21.3,46.6,263,Nyaman
+29.4,56.4,310,Kurang Nyaman
+29.2,83.7,304,Buruk
+22.8,49.6,507,Kurang Nyaman
+29.8,49.2,924,Buruk
+25.2,42.5,301,Nyaman
+21.6,70.0,199,Kurang Nyaman
+29.9,20.9,393,Buruk
+33.6,64.5,604,Buruk
+18.7,31.6,622,Kurang Nyaman
+38.5,28.7,913,Buruk
+29.2,46.4,208,Kurang Nyaman
+36.6,92.3,790,Buruk
+42.8,56.1,497,Buruk
+22.3,62.8,133,Nyaman
+26.9,61.6,304,Nyaman
+26.7,49.5,329,Nyaman
+21.2,63.9,318,Nyaman
+23.6,46.3,135,Nyaman
+29.8,53.0,811,Buruk
+43.3,82.9,757,Buruk
+25.1,53.3,67,Nyaman
+25.8,59.9,156,Nyaman
+41.0,22.3,771,Buruk
+31.4,67.5,675,Buruk
+27.9,39.2,432,Kurang Nyaman
+21.9,57.0,330,Nyaman
+21.3,43.8,308,Nyaman
+26.0,60.9,927,Buruk
+31.8,59.4,315,Kurang Nyaman
+25.0,59.0,366,Kurang Nyaman
+21.2,42.3,237,Nyaman
+22.3,49.7,148,Nyaman
+21.8,44.0,786,Buruk
+27.1,47.2,377,Kurang Nyaman
+25.0,44.6,327,Nyaman
+25.7,92.8,301,Buruk
+24.3,63.6,180,Nyaman
+30.4,53.5,277,Kurang Nyaman
+26.7,43.0,265,Nyaman
+21.6,55.2,99,Nyaman
+24.4,86.9,537,Buruk
+22.9,32.9,328,Kurang Nyaman
+19.8,33.9,560,Kurang Nyaman
+25.5,53.5,156,Nyaman
+28.8,57.6,736,Buruk
+29.1,25.6,615,Buruk
+28.2,40.7,344,Kurang Nyaman
+29.1,68.9,557,Kurang Nyaman
+30.3,94.7,373,Buruk
+27.8,87.0,318,Buruk
+32.4,73.1,526,Kurang Nyaman
+24.5,41.3,169,Nyaman
+31.7,73.3,632,Kurang Nyaman
+22.5,54.4,112,Nyaman
+22.8,69.7,125,Kurang Nyaman
+26.6,55.1,330,Nyaman
+30.2,35.2,400,Kurang Nyaman
+18.2,62.7,238,Kurang Nyaman
+27.2,61.8,297,Nyaman
+19.8,56.1,278,Nyaman
+43.4,66.3,546,Buruk
+28.8,78.3,397,Kurang Nyaman
+26.7,45.2,136,Nyaman
+22.4,49.6,572,Kurang Nyaman
+26.4,62.6,294,Nyaman
+27.6,67.1,438,Kurang Nyaman
+23.4,54.4,183,Nyaman
+42.1,59.4,163,Buruk
+25.5,69.1,133,Kurang Nyaman
+33.6,87.8,938,Buruk
+27.2,63.7,336,Nyaman
+22.3,58.2,250,Nyaman
+35.3,40.4,295,Buruk
+25.4,45.4,284,Nyaman
+24.9,83.8,539,Buruk
+26.6,45.4,326,Nyaman
+44.8,44.9,285,Buruk
+27.8,68.3,591,Kurang Nyaman
+24.3,65.4,339,Kurang Nyaman
+30.5,45.1,258,Kurang Nyaman
+25.2,59.5,316,Nyaman
+21.2,47.7,324,Nyaman
+24.9,44.3,123,Nyaman
+21.7,41.3,70,Nyaman
+42.6,47.3,355,Buruk
+42.5,92.8,712,Buruk
+24.4,56.1,762,Buruk
+27.2,41.9,305,Nyaman
+25.4,49.9,372,Kurang Nyaman
+23.0,62.0,938,Buruk
+22.6,50.4,945,Buruk
+27.4,70.4,775,Buruk
+30.2,24.0,316,Buruk
+41.3,67.4,230,Buruk
+38.4,70.5,486,Buruk
+39.6,85.8,803,Buruk
+24.6,50.5,669,Kurang Nyaman
+24.3,71.7,672,Buruk
+31.8,67.8,505,Kurang Nyaman
+21.9,63.7,84,Nyaman
+29.8,55.2,98,Kurang Nyaman
+29.1,45.0,164,Kurang Nyaman
+30.1,28.5,218,Buruk
+36.6,39.6,561,Buruk
+42.4,67.2,435,Buruk
+26.9,61.1,412,Kurang Nyaman
+22.3,61.5,887,Buruk
+26.1,45.0,143,Nyaman
+22.5,23.5,639,Buruk
+24.9,48.6,527,Kurang Nyaman
+22.6,51.4,906,Buruk
+17.6,40.8,596,Kurang Nyaman
+21.3,60.5,335,Nyaman
+27.7,59.4,281,Kurang Nyaman
+31.8,34.1,423,Kurang Nyaman
+37.5,72.2,200,Buruk
+33.1,39.6,907,Buruk
+22.9,53.3,155,Nyaman
+19.9,55.3,316,Kurang Nyaman
+30.9,33.3,520,Kurang Nyaman
+43.7,85.8,976,Buruk
+36.5,67.8,528,Buruk
+17.0,45.1,75,Kurang Nyaman
+21.2,52.6,130,Nyaman
+28.0,42.4,683,Buruk
+31.1,76.3,406,Kurang Nyaman
+22.2,48.7,250,Nyaman
+21.5,42.3,218,Nyaman
+25.1,44.1,320,Nyaman
+36.2,92.8,711,Buruk
+30.4,75.6,617,Kurang Nyaman
+34.7,40.1,548,Buruk
+33.3,83.5,696,Buruk
+42.3,59.7,355,Buruk
+26.7,61.2,202,Nyaman
+29.7,21.7,500,Buruk
+37.1,56.1,378,Buruk
+26.6,84.8,184,Buruk
+43.9,46.6,175,Buruk
+27.0,46.9,440,Kurang Nyaman
+24.2,53.2,94,Nyaman
+16.9,60.1,292,Kurang Nyaman
+25.6,56.4,317,Nyaman
+39.1,56.2,241,Buruk
+25.0,57.0,248,Nyaman
+34.0,92.7,965,Buruk
+20.0,49.9,102,Kurang Nyaman
+25.4,61.6,988,Buruk
+22.2,50.6,135,Nyaman
+43.2,54.7,122,Buruk
+26.1,76.7,335,Kurang Nyaman
+18.7,32.2,569,Kurang Nyaman
+26.3,28.3,196,Kurang Nyaman
+37.8,70.3,262,Buruk
+21.3,59.6,951,Buruk
+31.5,79.2,608,Kurang Nyaman
+25.0,46.8,237,Nyaman
+31.0,61.3,252,Kurang Nyaman
+42.4,22.2,700,Buruk
+23.9,48.9,767,Buruk
+27.0,54.2,243,Nyaman
+25.1,48.2,96,Nyaman
+39.4,25.6,746,Buruk
+29.5,51.2,849,Buruk
+21.3,48.6,629,Kurang Nyaman
+21.3,56.3,83,Nyaman
+22.1,58.6,353,Nyaman
+36.4,48.8,263,Buruk
+25.3,61.5,292,Nyaman
+21.6,56.3,436,Kurang Nyaman
+26.7,74.8,656,Buruk
+23.2,49.7,581,Kurang Nyaman
+21.9,49.7,637,Kurang Nyaman
+23.0,76.6,136,Kurang Nyaman
+22.2,50.9,339,Nyaman
+23.0,63.9,736,Buruk
+33.0,67.9,461,Kurang Nyaman
+39.4,38.2,387,Buruk
+24.7,54.5,545,Kurang Nyaman
+30.4,71.1,357,Kurang Nyaman
+25.8,38.0,196,Kurang Nyaman
+43.9,92.2,793,Buruk
+25.7,42.0,243,Nyaman
+44.7,87.8,728,Buruk
+25.7,44.5,267,Nyaman
+24.5,47.4,107,Nyaman
+37.5,24.3,882,Buruk
+28.7,67.9,601,Kurang Nyaman
+39.2,28.6,991,Buruk
+19.3,31.1,589,Kurang Nyaman
+32.1,42.0,99,Kurang Nyaman
+26.7,46.3,767,Buruk
+24.7,45.8,143,Nyaman
+26.1,60.9,175,Nyaman
+21.0,52.6,572,Kurang Nyaman
+30.5,52.4,327,Kurang Nyaman
+25.1,60.8,69,Nyaman
+30.5,43.8,167,Kurang Nyaman
+29.4,55.6,851,Buruk
+40.6,71.2,548,Buruk
+25.2,56.6,713,Buruk
+18.8,35.1,632,Kurang Nyaman
+21.4,53.8,191,Nyaman
+32.4,67.0,543,Kurang Nyaman
+21.6,59.3,238,Nyaman
+35.5,38.6,472,Buruk
+22.2,58.5,187,Nyaman
+30.6,63.6,310,Kurang Nyaman
+24.5,41.9,122,Nyaman
+29.6,56.4,773,Buruk
+28.1,74.1,456,Kurang Nyaman
+22.0,36.1,227,Kurang Nyaman
+17.0,62.1,137,Kurang Nyaman
+32.1,68.1,416,Kurang Nyaman
+16.8,52.6,80,Kurang Nyaman
+24.4,43.9,129,Nyaman
+24.9,53.9,447,Kurang Nyaman
+28.9,72.9,592,Kurang Nyaman
+44.0,51.6,241,Buruk
+44.5,77.0,492,Buruk
+29.7,66.0,708,Buruk
+28.5,71.6,615,Kurang Nyaman
+21.6,55.4,89,Nyaman
+23.3,58.0,390,Kurang Nyaman
+24.5,49.7,201,Nyaman
+26.1,83.8,565,Buruk
+22.7,50.3,167,Nyaman
+27.4,73.7,704,Buruk
+22.4,46.2,661,Buruk
+16.8,36.6,559,Kurang Nyaman
+21.9,47.9,895,Buruk
+23.1,36.3,88,Kurang Nyaman
+38.5,53.8,233,Buruk
+43.4,27.1,769,Buruk
+34.1,94.2,806,Buruk
+22.0,46.9,227,Nyaman
+30.0,22.0,446,Buruk
+43.3,66.6,162,Buruk
+24.4,51.3,775,Buruk
+28.4,68.8,573,Kurang Nyaman
+20.8,37.7,262,Kurang Nyaman
+24.5,58.1,268,Nyaman
+32.9,68.1,374,Buruk
+36.4,67.5,231,Buruk
+25.1,49.8,283,Nyaman
+31.4,64.4,822,Buruk
+20.7,51.0,320,Kurang Nyaman
+30.1,31.0,411,Kurang Nyaman
+37.7,61.1,425,Buruk
+31.7,64.1,295,Kurang Nyaman
+21.6,91.0,274,Buruk
+26.4,50.7,467,Kurang Nyaman
+23.5,48.5,235,Nyaman
+39.8,80.9,687,Buruk
+39.6,87.4,861,Buruk
+21.6,66.9,339,Kurang Nyaman
+16.3,37.8,559,Kurang Nyaman
+23.3,52.2,302,Nyaman
+41.5,88.3,1000,Buruk
+40.3,81.6,419,Buruk
+26.1,46.9,255,Nyaman
+29.6,73.9,356,Kurang Nyaman
+25.8,57.0,270,Nyaman
+21.8,43.5,233,Nyaman
+24.8,43.6,117,Nyaman
+29.1,28.5,216,Buruk
+33.6,66.0,439,Buruk
+21.4,51.8,123,Nyaman
+31.1,71.9,447,Kurang Nyaman
+21.7,57.7,166,Nyaman
+25.9,64.8,388,Kurang Nyaman
+25.6,47.2,634,Kurang Nyaman
+21.4,57.1,118,Nyaman
+29.7,72.8,936,Buruk
+22.8,43.5,599,Kurang Nyaman
+41.0,82.0,850,Buruk
+25.5,46.7,127,Nyaman
+26.2,44.0,548,Kurang Nyaman
+25.9,47.6,122,Nyaman
+31.9,54.1,119,Kurang Nyaman
+31.2,78.4,591,Kurang Nyaman
+29.8,52.7,865,Buruk
+31.5,37.0,402,Kurang Nyaman
+21.3,57.6,90,Nyaman
+24.0,54.1,232,Nyaman
+41.1,77.2,709,Buruk
+25.0,62.7,516,Kurang Nyaman
+26.2,50.5,135,Nyaman
+24.9,59.3,174,Nyaman
+26.2,52.7,230,Nyaman
+30.4,51.5,262,Kurang Nyaman
+19.2,52.1,550,Kurang Nyaman
+29.8,73.9,371,Kurang Nyaman
+25.1,59.3,271,Nyaman
+25.3,52.8,246,Nyaman
+31.1,37.6,445,Kurang Nyaman
+26.0,62.7,668,Buruk
+25.2,43.6,504,Kurang Nyaman
+22.2,56.9,197,Nyaman
+36.3,82.9,844,Buruk
+27.1,62.9,137,Nyaman
+28.1,54.5,695,Buruk
+18.0,45.1,431,Kurang Nyaman
+24.2,50.8,485,Kurang Nyaman
+42.3,45.3,476,Buruk
+35.2,28.5,954,Buruk
+24.6,65.7,322,Nyaman
+28.3,56.4,302,Kurang Nyaman
+26.0,41.9,185,Nyaman
+27.6,79.4,354,Kurang Nyaman
+30.1,71.4,423,Kurang Nyaman
+26.1,69.2,893,Buruk
+35.5,58.5,384,Buruk
+25.1,52.0,740,Buruk
+21.3,48.3,336,Nyaman
+24.3,56.4,312,Nyaman
+23.3,54.2,485,Kurang Nyaman
+23.5,44.9,177,Nyaman
+25.0,44.6,278,Nyaman
+19.0,43.8,236,Kurang Nyaman
+21.4,50.8,242,Nyaman
+23.5,44.2,615,Kurang Nyaman
+16.5,62.9,267,Kurang Nyaman
+22.0,53.8,896,Buruk
+30.9,61.2,134,Kurang Nyaman
+24.3,93.4,556,Buruk
+24.3,60.9,132,Nyaman
+21.9,40.8,719,Buruk
+25.8,59.7,199,Nyaman
+22.9,58.0,287,Nyaman
+24.3,58.9,604,Kurang Nyaman
+21.6,61.7,333,Nyaman
+31.1,51.5,155,Kurang Nyaman
+23.2,62.7,136,Nyaman
+31.2,41.6,317,Kurang Nyaman
+31.2,50.3,319,Kurang Nyaman
+30.4,84.2,967,Buruk
+22.0,55.8,342,Nyaman
+31.9,78.0,394,Kurang Nyaman
+33.2,20.7,830,Buruk
+23.1,79.5,228,Kurang Nyaman
+23.2,45.4,637,Kurang Nyaman
+22.6,58.4,107,Nyaman
+39.8,40.2,370,Buruk
+25.2,87.6,187,Buruk
+29.7,51.3,312,Kurang Nyaman
+25.2,55.4,255,Nyaman
+31.6,66.1,582,Kurang Nyaman
+25.4,92.1,488,Buruk
+37.1,85.1,975,Buruk
+26.9,84.4,462,Buruk
+18.6,50.5,369,Kurang Nyaman
+27.3,49.1,414,Kurang Nyaman
+23.3,51.9,86,Nyaman
+34.3,66.2,573,Buruk
+26.8,74.8,880,Buruk
+28.9,55.8,301,Nyaman
+39.1,80.8,728,Buruk
+25.1,54.6,384,Kurang Nyaman
+24.4,54.4,142,Nyaman
+28.5,42.6,148,Kurang Nyaman
+40.6,73.0,208,Buruk
+25.3,44.1,205,Nyaman
+22.2,56.9,354,Nyaman
+25.8,52.7,315,Nyaman
+35.0,74.8,209,Buruk
+28.2,59.3,354,Nyaman
+30.6,48.7,92,Kurang Nyaman
+26.3,84.3,106,Buruk
+44.8,84.2,999,Buruk
+29.1,71.6,744,Buruk
+22.5,47.3,278,Nyaman
+26.9,52.3,199,Nyaman
+27.2,44.5,79,Nyaman
+27.6,83.9,119,Buruk
+21.2,80.8,476,Buruk
+23.1,22.3,594,Buruk
+32.1,54.9,768,Buruk
+21.6,66.8,830,Buruk
+24.9,43.6,522,Kurang Nyaman
+29.6,79.5,474,Kurang Nyaman
+24.0,72.3,274,Kurang Nyaman
+21.4,69.7,213,Kurang Nyaman
+31.8,66.5,479,Kurang Nyaman
+22.0,43.6,125,Nyaman
+30.5,41.7,248,Kurang Nyaman
+28.8,25.4,364,Buruk
+26.6,62.9,88,Nyaman
+25.8,57.6,872,Buruk
+33.6,84.1,801,Buruk
+30.7,64.6,223,Kurang Nyaman
+31.3,73.9,621,Kurang Nyaman
+41.9,80.3,900,Buruk
+26.5,69.3,870,Buruk
+31.0,70.6,576,Kurang Nyaman
+21.4,48.4,324,Nyaman
+35.4,73.7,790,Buruk
+21.9,58.5,906,Buruk
+23.5,61.8,298,Nyaman
+29.7,48.3,256,Kurang Nyaman
+36.5,89.9,739,Buruk
+29.7,59.8,766,Buruk
+20.2,53.2,230,Kurang Nyaman
+22.2,44.4,324,Nyaman
+23.1,44.4,211,Nyaman
+21.9,53.0,122,Nyaman
+26.5,76.6,200,Kurang Nyaman
+23.0,92.4,263,Buruk
+25.5,48.7,493,Kurang Nyaman
+39.0,80.5,660,Buruk
+29.5,39.1,275,Kurang Nyaman
+23.8,45.6,164,Nyaman
+22.2,43.9,134,Nyaman
+28.5,92.6,261,Buruk
+29.5,34.4,617,Kurang Nyaman
+26.3,62.9,95,Nyaman
+21.3,59.0,322,Nyaman
+25.0,49.2,305,Nyaman
+27.2,26.1,277,Kurang Nyaman
+32.9,21.7,901,Buruk
+22.4,39.5,82,Kurang Nyaman
+23.4,51.4,93,Nyaman
+30.4,52.1,89,Kurang Nyaman
+15.9,55.4,122,Kurang Nyaman
+31.3,70.3,457,Kurang Nyaman
+26.3,65.3,128,Kurang Nyaman
+27.9,41.6,155,Kurang Nyaman
+27.1,44.0,221,Nyaman
+24.7,81.0,638,Buruk
+21.4,70.8,985,Buruk
+22.8,55.2,324,Nyaman
+32.3,34.9,565,Kurang Nyaman
+27.7,43.2,297,Nyaman
+25.7,60.4,214,Nyaman
+21.7,52.1,158,Nyaman
+17.6,35.0,584,Kurang Nyaman
+26.2,47.0,919,Buruk
+22.3,52.1,439,Kurang Nyaman
+35.9,22.2,956,Buruk
+31.4,80.6,421,Kurang Nyaman
+38.2,73.7,530,Buruk
+32.2,61.8,195,Kurang Nyaman
+29.9,59.0,257,Kurang Nyaman
+23.7,49.0,774,Buruk
+24.9,60.0,230,Nyaman
+44.4,27.1,725,Buruk
+24.5,63.8,298,Nyaman
+25.6,45.2,328,Nyaman
+22.2,61.6,266,Nyaman
+20.2,31.8,374,Kurang Nyaman
+27.9,42.0,161,Kurang Nyaman
+37.0,28.6,981,Buruk
+23.9,42.9,237,Nyaman
+31.5,61.5,202,Kurang Nyaman
+26.8,45.9,149,Nyaman
+24.4,60.5,65,Nyaman
+16.2,59.8,73,Kurang Nyaman
+25.6,65.1,198,Kurang Nyaman
+29.0,71.0,382,Kurang Nyaman
+26.8,49.9,761,Buruk
+27.3,28.2,295,Buruk
+29.5,62.7,82,Kurang Nyaman
+38.1,21.4,813,Buruk
+22.4,76.2,147,Kurang Nyaman
+36.5,93.4,806,Buruk
+26.4,46.3,278,Nyaman
+26.3,49.0,226,Nyaman
+25.8,48.3,291,Nyaman
+22.7,57.8,96,Nyaman
+33.5,24.4,790,Buruk
+23.7,37.8,288,Kurang Nyaman
+24.9,64.2,671,Buruk
+23.8,53.6,369,Nyaman
+31.5,56.7,304,Kurang Nyaman
+16.9,54.4,302,Kurang Nyaman
+30.8,75.1,597,Kurang Nyaman
+38.7,20.5,1000,Buruk
+36.4,72.8,411,Buruk
+40.3,46.0,211,Buruk
+23.6,58.2,296,Nyaman
+24.0,51.1,644,Kurang Nyaman
+25.6,32.6,112,Kurang Nyaman
+19.9,32.9,432,Kurang Nyaman
+22.4,47.2,757,Buruk
+22.1,47.6,103,Nyaman
+25.9,55.1,234,Nyaman
+30.2,39.2,112,Kurang Nyaman
+18.5,37.0,525,Kurang Nyaman
+25.4,59.4,337,Nyaman
+23.0,45.4,936,Buruk
+25.2,71.9,339,Kurang Nyaman
+28.9,49.3,188,Kurang Nyaman
+27.3,74.7,100,Kurang Nyaman
+21.3,47.8,458,Kurang Nyaman
+23.2,61.7,110,Nyaman
+24.4,25.1,596,Buruk
+40.5,58.5,139,Buruk
+30.5,65.3,373,Kurang Nyaman
+24.1,50.2,441,Kurang Nyaman
+23.9,22.8,125,Buruk
+25.3,57.3,579,Kurang Nyaman
+23.2,51.5,970,Buruk
+43.5,81.2,779,Buruk
+24.0,59.0,933,Buruk
+26.8,53.1,65,Nyaman
+27.1,55.5,526,Kurang Nyaman
+24.0,46.7,154,Nyaman
+26.6,54.4,489,Kurang Nyaman
+25.7,52.6,221,Nyaman
+21.6,50.0,322,Nyaman
+21.7,54.7,123,Nyaman
+39.6,33.9,216,Buruk
+28.6,70.6,515,Kurang Nyaman
+33.4,24.1,747,Buruk
+22.6,62.2,319,Nyaman
+31.3,92.7,272,Buruk
+24.3,61.4,157,Nyaman
+35.9,22.5,919,Buruk
+28.2,59.5,962,Buruk
+24.3,68.5,124,Kurang Nyaman
+26.0,60.6,598,Kurang Nyaman
+29.2,73.8,546,Kurang Nyaman
+30.4,75.1,482,Kurang Nyaman
+21.4,43.1,496,Kurang Nyaman
+32.2,72.3,533,Kurang Nyaman
+26.9,47.5,275,Nyaman
+26.0,53.6,318,Nyaman
+26.4,50.0,298,Nyaman
+32.5,62.0,101,Kurang Nyaman
+24.4,58.3,339,Nyaman
+23.7,62.0,289,Nyaman
+25.0,55.4,303,Nyaman
+26.8,52.3,113,Nyaman
+25.2,33.8,210,Kurang Nyaman
+22.6,42.9,71,Nyaman
+26.1,54.7,303,Nyaman
+31.0,74.2,386,Kurang Nyaman
+28.6,66.2,638,Kurang Nyaman
+21.2,42.0,240,Nyaman
+36.1,81.6,850,Buruk
+21.5,55.6,501,Kurang Nyaman
+25.2,62.8,176,Nyaman
+33.0,57.1,595,Buruk
+27.8,47.2,279,Kurang Nyaman
+29.2,75.6,510,Kurang Nyaman
+28.0,38.7,899,Buruk
+42.7,65.8,283,Buruk
+25.0,36.2,167,Kurang Nyaman
+31.0,48.5,113,Kurang Nyaman
+22.1,47.4,703,Buruk
+15.9,47.9,201,Kurang Nyaman
+22.6,47.5,336,Nyaman
+37.7,64.9,411,Buruk
+41.0,71.5,502,Buruk
+34.9,89.7,828,Buruk
+19.9,31.2,395,Kurang Nyaman
+23.6,43.7,277,Nyaman
+28.5,66.2,500,Kurang Nyaman
+25.8,47.4,292,Nyaman
+24.1,64.7,354,Kurang Nyaman
+21.0,44.9,435,Kurang Nyaman
+23.3,61.6,161,Nyaman
+26.6,59.8,280,Nyaman
+23.6,48.5,441,Kurang Nyaman
+24.7,59.1,68,Nyaman
+27.6,54.0,221,Kurang Nyaman
+26.9,33.4,198,Kurang Nyaman
+23.5,69.5,349,Kurang Nyaman
+26.8,52.3,90,Nyaman
+42.4,20.1,895,Buruk
+23.0,55.1,225,Nyaman
+21.4,49.6,110,Nyaman
+29.9,45.7,764,Buruk
+24.9,43.8,286,Nyaman
+32.1,75.3,409,Kurang Nyaman
+26.9,50.8,119,Nyaman
+30.1,63.0,108,Kurang Nyaman
+24.2,42.1,763,Buruk
+29.3,47.1,758,Buruk
+36.6,20.9,856,Buruk
+28.0,75.7,467,Kurang Nyaman
+26.6,48.6,81,Nyaman
+25.5,46.7,316,Nyaman
+31.4,73.9,782,Buruk
+26.5,55.5,125,Nyaman
+40.0,74.0,379,Buruk
+22.7,44.7,310,Nyaman
+28.4,40.9,291,Kurang Nyaman
+30.4,82.8,558,Buruk
+24.7,64.3,309,Nyaman
+26.3,54.6,160,Nyaman
+27.1,59.2,304,Nyaman
+23.2,59.6,272,Nyaman
+23.3,58.5,297,Nyaman
+25.6,72.4,215,Kurang Nyaman
+21.5,49.3,251,Nyaman
+23.8,42.8,311,Nyaman
+26.8,79.6,308,Kurang Nyaman
+21.9,59.9,391,Kurang Nyaman
+28.8,67.4,613,Kurang Nyaman
+31.8,69.1,585,Kurang Nyaman
+23.1,48.1,111,Nyaman
+24.1,62.3,321,Nyaman
+25.5,53.1,67,Nyaman
+22.3,26.5,599,Buruk
+31.2,55.8,960,Buruk
+26.3,24.1,453,Buruk
+24.5,48.7,307,Nyaman
+38.3,71.8,203,Buruk
+42.8,38.0,395,Buruk
+21.8,61.7,583,Kurang Nyaman
+25.8,51.6,144,Nyaman
+25.6,51.3,255,Nyaman
+36.9,75.3,581,Buruk
+25.5,44.7,91,Nyaman
+27.2,63.8,109,Nyaman
+22.3,59.6,326,Nyaman
+44.8,69.4,304,Buruk
+21.0,64.1,600,Kurang Nyaman
+26.4,52.5,66,Nyaman
+24.1,53.1,864,Buruk
+25.5,40.5,672,Buruk
+22.4,63.3,136,Nyaman
+25.9,51.7,247,Nyaman
+29.3,69.0,417,Kurang Nyaman
+27.0,43.3,109,Nyaman
+21.7,53.5,785,Buruk
+26.4,60.2,325,Nyaman
+23.6,64.8,296,Nyaman
+21.7,70.0,122,Kurang Nyaman
+21.8,52.2,458,Kurang Nyaman
+29.1,73.8,539,Kurang Nyaman
+33.5,72.1,209,Buruk
+31.6,78.7,607,Kurang Nyaman
+27.8,72.1,906,Buruk
+21.7,53.7,244,Nyaman
+23.1,54.4,284,Nyaman
+28.2,73.4,389,Kurang Nyaman
+23.2,51.5,66,Nyaman
+23.8,50.7,310,Nyaman
+28.9,69.1,481,Kurang Nyaman
+21.7,40.8,576,Kurang Nyaman
+20.4,33.5,448,Kurang Nyaman
+36.4,49.9,144,Buruk
+26.8,58.7,339,Nyaman
+21.0,70.3,234,Kurang Nyaman
+24.8,49.3,606,Kurang Nyaman
+24.5,58.4,767,Buruk
+32.4,65.2,591,Kurang Nyaman
+36.7,68.0,600,Buruk
+25.0,49.1,288,Nyaman
+28.3,93.0,438,Buruk
+31.0,74.3,549,Kurang Nyaman
+36.9,27.4,913,Buruk
+26.7,56.7,178,Nyaman
+16.4,45.1,83,Kurang Nyaman
+38.9,90.3,729,Buruk
+24.3,55.1,455,Kurang Nyaman
+29.5,74.5,537,Kurang Nyaman
+29.9,73.2,354,Kurang Nyaman
+26.3,58.2,207,Nyaman
+23.3,46.9,85,Nyaman
+22.9,78.5,294,Kurang Nyaman
+39.2,87.8,694,Buruk
+25.1,47.2,78,Nyaman
+23.4,52.1,332,Nyaman
+21.4,49.2,63,Nyaman
+38.5,91.3,755,Buruk
+25.4,50.1,133,Nyaman
+36.4,43.1,315,Buruk
+26.6,63.7,274,Nyaman
+33.8,52.3,621,Buruk
+23.0,43.0,305,Nyaman
+37.7,91.8,851,Buruk
+25.6,46.0,714,Buruk
+25.5,43.1,92,Nyaman
+25.4,49.7,342,Nyaman
+30.2,75.5,588,Kurang Nyaman
+22.7,46.8,472,Kurang Nyaman
+24.6,43.9,158,Nyaman
+20.6,59.8,155,Kurang Nyaman
+26.1,62.8,258,Nyaman
+29.5,64.2,796,Buruk
+34.8,70.9,623,Buruk
+28.0,53.6,214,Kurang Nyaman
+23.4,90.9,560,Buruk
+28.1,77.0,443,Kurang Nyaman
+23.9,44.0,315,Nyaman
+25.7,51.3,526,Kurang Nyaman
+39.9,84.5,652,Buruk
+22.9,55.2,118,Nyaman
+31.3,46.2,187,Kurang Nyaman
+31.2,48.5,714,Buruk
+23.1,56.8,363,Kurang Nyaman
+34.2,82.1,903,Buruk
+26.7,58.1,507,Kurang Nyaman
+27.6,54.0,244,Kurang Nyaman
+23.6,62.3,74,Nyaman
+38.3,80.1,951,Buruk
+23.7,43.9,501,Kurang Nyaman
+29.2,73.8,580,Kurang Nyaman
+29.5,40.4,720,Buruk
+31.3,76.0,417,Kurang Nyaman
+29.2,66.5,486,Kurang Nyaman
+44.3,27.7,655,Buruk
+26.5,41.2,319,Nyaman
+27.9,74.8,561,Kurang Nyaman
+22.3,51.4,649,Kurang Nyaman
+37.2,37.0,458,Buruk
+24.8,53.3,307,Nyaman
+23.3,69.6,344,Kurang Nyaman
+21.4,59.8,500,Kurang Nyaman
+22.7,44.8,133,Nyaman
+26.0,70.6,816,Buruk
+25.4,44.2,795,Buruk
+28.4,68.8,753,Buruk
+24.7,55.9,194,Nyaman
+40.8,47.4,372,Buruk
+21.8,43.9,237,Nyaman
+30.8,70.9,857,Buruk
+30.1,66.3,372,Kurang Nyaman
+24.2,46.3,242,Nyaman
+29.4,64.5,170,Kurang Nyaman
+28.1,62.5,777,Buruk
+31.4,63.6,891,Buruk
+25.4,52.4,922,Buruk
+35.1,90.0,885,Buruk
+27.7,61.5,311,Nyaman
+29.4,64.3,301,Kurang Nyaman
+32.7,73.6,455,Buruk
+27.1,51.6,301,Nyaman
+24.0,52.6,851,Buruk
+26.6,41.8,149,Nyaman
+35.5,50.9,122,Buruk
+34.1,87.7,839,Buruk
+25.2,55.4,324,Nyaman
+21.9,53.0,122,Nyaman
+21.5,53.0,305,Nyaman
+23.4,34.7,348,Kurang Nyaman
+31.8,71.4,383,Kurang Nyaman
+29.7,34.4,617,Kurang Nyaman
+24.4,40.7,355,Kurang Nyaman
+25.8,41.8,715,Buruk
+31.6,50.3,250,Kurang Nyaman
+29.5,74.2,412,Kurang Nyaman
+23.3,53.8,207,Nyaman
+27.9,40.9,921,Buruk
+29.3,70.7,602,Kurang Nyaman
+24.0,62.7,307,Nyaman
+22.4,48.9,62,Nyaman
+32.5,52.2,190,Kurang Nyaman
+42.7,45.2,515,Buruk
+27.6,51.2,248,Kurang Nyaman
+42.7,20.0,657,Buruk
+21.5,53.5,244,Nyaman
+22.9,54.4,253,Nyaman
+23.5,43.4,258,Nyaman
+23.6,44.5,291,Nyaman
+30.5,77.8,594,Kurang Nyaman
+30.8,68.1,399,Kurang Nyaman
+43.0,84.0,953,Buruk
+21.3,53.2,275,Nyaman
+21.8,86.9,582,Buruk
+22.4,51.8,192,Nyaman
+23.8,60.0,473,Kurang Nyaman
+27.4,85.8,628,Buruk
+23.4,60.5,912,Buruk
+40.8,94.3,994,Buruk
+24.3,50.1,265,Nyaman
+26.7,51.5,343,Nyaman
+23.8,51.8,66,Nyaman
+43.8,73.6,358,Buruk
+32.5,51.6,269,Kurang Nyaman
+28.5,79.3,518,Kurang Nyaman
+23.5,43.5,543,Kurang Nyaman
+21.9,51.5,262,Nyaman
+41.0,83.9,924,Buruk
+21.9,63.5,276,Nyaman
+29.0,66.7,413,Kurang Nyaman
+30.7,56.4,672,Buruk
+23.8,68.8,209,Kurang Nyaman
+24.9,57.9,328,Nyaman
+23.5,53.4,208,Nyaman
+27.2,63.2,325,Nyaman
+22.9,37.7,309,Kurang Nyaman
+22.6,64.0,294,Nyaman
+21.5,53.2,76,Nyaman
+37.3,85.6,746,Buruk
+24.6,44.2,84,Nyaman
+43.6,22.2,740,Buruk
+30.4,49.0,862,Buruk
+22.8,57.7,296,Nyaman
+36.8,92.7,811,Buruk
+28.1,69.2,420,Kurang Nyaman
+26.9,41.8,105,Nyaman
+20.4,46.9,355,Nyaman
+41.5,92.0,879,Buruk
+24.1,51.1,195,Nyaman
+24.0,54.4,370,Nyaman
+21.8,49.1,141,Nyaman
+24.8,49.1,267,Nyaman
+29.3,40.5,122,Kurang Nyaman
+25.1,49.0,225,Nyaman
+24.6,91.9,443,Buruk
+22.9,21.7,420,Buruk
+30.4,75.0,506,Kurang Nyaman
+21.6,21.1,248,Buruk
+24.8,49.0,193,Nyaman
+22.3,51.1,143,Nyaman
+27.2,62.3,538,Kurang Nyaman
+22.6,55.3,120,Nyaman
+30.3,64.1,299,Kurang Nyaman
+33.6,52.5,323,Buruk
+41.1,82.2,708,Buruk
+31.1,68.1,640,Kurang Nyaman
+21.9,42.9,332,Nyaman
+27.7,36.4,575,Kurang Nyaman
+26.2,61.5,174,Nyaman
+44.6,73.6,253,Buruk
+27.7,49.5,325,Kurang Nyaman
+22.6,65.2,298,Kurang Nyaman
+22.5,53.8,601,Kurang Nyaman
+29.7,76.1,401,Kurang Nyaman
+22.4,43.5,82,Nyaman
+25.2,51.8,372,Kurang Nyaman
+25.5,61.1,258,Nyaman
+25.1,44.1,129,Nyaman
+21.9,63.9,336,Nyaman
+22.8,90.9,234,Buruk
+21.8,49.5,319,Nyaman
+39.8,58.7,558,Buruk
+31.2,76.2,496,Kurang Nyaman
+25.2,46.5,199,Nyaman
+24.2,63.7,246,Nyaman
+27.5,64.0,373,Kurang Nyaman
+22.6,62.8,133,Nyaman
+25.4,57.2,223,Nyaman
+28.0,58.9,143,Kurang Nyaman
+19.6,39.3,578,Kurang Nyaman
+23.4,26.3,157,Buruk
+33.2,91.7,989,Buruk
+21.5,37.8,328,Nyaman
+24.9,47.8,381,Nyaman
+31.2,71.0,567,Kurang Nyaman
+30.0,71.9,552,Kurang Nyaman
+24.0,42.3,210,Nyaman
+29.9,57.1,933,Buruk
+43.2,45.2,463,Buruk
+21.7,46.1,301,Nyaman
+32.4,71.2,493,Kurang Nyaman
+26.9,22.9,440,Buruk
+27.1,58.5,293,Nyaman
+28.8,59.4,116,Kurang Nyaman
+32.0,69.1,424,Kurang Nyaman
+26.4,86.9,614,Buruk
+26.6,49.0,321,Nyaman
+26.9,43.3,432,Kurang Nyaman
+22.6,57.0,543,Kurang Nyaman
+28.5,21.0,154,Buruk
+25.4,51.4,318,Nyaman
+26.6,43.3,178,Nyaman
+25.6,63.8,104,Nyaman
+31.4,76.1,545,Kurang Nyaman
+24.7,52.8,124,Nyaman
+26.6,62.7,324,Nyaman
+26.9,61.1,304,Nyaman
+16.2,62.3,309,Kurang Nyaman
+25.4,44.4,227,Nyaman
+23.8,56.5,75,Nyaman
+25.3,84.9,343,Buruk
+33.7,35.8,147,Buruk
+24.1,47.9,157,Nyaman
+31.2,28.6,210,Buruk
+31.4,78.3,503,Kurang Nyaman
+17.8,55.9,149,Kurang Nyaman
+22.9,55.9,187,Nyaman
+34.7,44.3,437,Buruk
+26.5,42.8,72,Nyaman
+36.2,49.1,204,Buruk
+28.3,74.0,452,Kurang Nyaman
+31.7,53.6,913,Buruk
+41.6,90.6,804,Buruk
+25.5,63.3,121,Nyaman
+23.1,42.7,316,Nyaman
+21.9,56.9,592,Kurang Nyaman
+28.7,25.1,283,Buruk
+23.4,67.6,856,Buruk
+20.3,36.8,548,Kurang Nyaman
+21.1,46.9,539,Kurang Nyaman
+26.7,55.7,255,Nyaman
+30.5,68.8,649,Kurang Nyaman
+22.8,48.7,315,Nyaman
+21.2,41.0,394,Kurang Nyaman
+23.8,67.0,345,Kurang Nyaman
+23.1,28.4,319,Buruk
+24.9,45.9,637,Kurang Nyaman
+23.7,61.7,342,Nyaman
+28.8,74.7,575,Kurang Nyaman
+15.0,43.1,122,Kurang Nyaman
+25.1,42.0,215,Nyaman
+25.8,56.0,342,Nyaman
+38.3,84.1,969,Buruk
+31.5,32.6,478,Kurang Nyaman
+21.2,60.4,157,Kurang Nyaman
+41.3,91.2,868,Buruk
+24.1,61.5,128,Nyaman
+32.0,68.2,506,Kurang Nyaman
+22.2,60.3,868,Buruk
+37.0,82.2,761,Buruk
+21.7,72.8,197,Kurang Nyaman
+26.1,49.6,345,Nyaman
+27.1,62.9,295,Nyaman
+26.4,62.4,333,Nyaman
+24.7,62.4,325,Nyaman
+24.2,64.6,593,Kurang Nyaman
+42.4,37.7,539,Buruk
+37.9,87.7,756,Buruk
+26.7,60.7,384,Kurang Nyaman
+30.5,66.6,369,Kurang Nyaman
+25.6,55.3,267,Nyaman
+32.2,65.3,506,Kurang Nyaman
+36.0,68.0,599,Buruk
+25.4,49.4,173,Nyaman
+21.4,61.2,81,Nyaman
+43.8,90.3,685,Buruk
+21.1,63.7,794,Buruk
+28.5,62.5,275,Kurang Nyaman
+27.1,44.1,719,Buruk
+25.1,76.6,272,Kurang Nyaman
+31.1,88.2,315,Buruk
+27.7,64.2,286,Kurang Nyaman
+24.1,73.3,858,Buruk
+27.8,41.3,158,Kurang Nyaman
+23.0,43.1,153,Nyaman
+21.4,55.3,104,Nyaman
+39.2,68.2,632,Buruk
+24.2,51.6,291,Nyaman
+23.1,59.7,336,Nyaman
+20.8,51.1,300,Nyaman
+25.8,47.4,219,Nyaman
+30.3,66.5,513,Kurang Nyaman
+41.1,36.4,417,Buruk
+27.4,47.5,871,Buruk
+38.6,84.7,659,Buruk
+24.6,45.3,171,Nyaman
+28.6,41.3,987,Buruk
+27.2,55.4,762,Buruk
+23.7,53.5,374,Kurang Nyaman
+16.3,31.0,377,Kurang Nyaman
+24.2,53.9,316,Nyaman
+31.6,85.9,357,Buruk
+41.9,21.4,823,Buruk
+23.4,72.2,253,Kurang Nyaman
+31.7,51.6,188,Kurang Nyaman
+27.2,47.6,439,Kurang Nyaman
+35.8,54.4,473,Buruk
+23.1,64.8,283,Nyaman
+29.2,52.8,130,Kurang Nyaman
+25.4,31.4,140,Kurang Nyaman
+30.3,53.3,271,Kurang Nyaman
+24.7,46.9,498,Kurang Nyaman
+31.3,58.2,853,Buruk
+39.9,27.2,858,Buruk
+23.4,30.6,260,Kurang Nyaman
+26.1,49.7,142,Nyaman
+25.9,65.3,250,Kurang Nyaman
+22.0,70.3,900,Buruk
+28.5,76.3,405,Kurang Nyaman
+24.5,44.5,99,Nyaman
+25.1,56.1,557,Kurang Nyaman
+24.8,65.4,630,Kurang Nyaman
+21.6,59.9,140,Nyaman
+23.4,45.3,159,Nyaman
+24.3,40.6,494,Kurang Nyaman
+31.8,76.1,353,Kurang Nyaman
+30.0,72.7,572,Kurang Nyaman
+31.6,68.8,611,Kurang Nyaman
+23.1,63.7,84,Nyaman
+26.3,91.6,503,Buruk
+17.7,33.2,549,Kurang Nyaman
+29.7,67.4,468,Kurang Nyaman
+24.9,67.8,203,Kurang Nyaman
+43.4,28.1,908,Buruk
+22.2,48.4,179,Nyaman
+28.0,44.9,889,Buruk
+27.8,90.9,317,Buruk
+24.4,46.5,177,Nyaman
+21.9,94.2,364,Buruk
+32.9,95.0,824,Buruk
+27.3,56.3,299,Nyaman
+22.3,58.4,804,Buruk
+22.4,53.7,661,Buruk
+29.3,68.5,530,Kurang Nyaman
+29.6,25.4,464,Buruk
+25.6,42.5,339,Nyaman
+34.3,60.8,508,Buruk
+27.1,50.5,210,Nyaman
+22.9,58.8,227,Nyaman
+30.7,46.0,199,Kurang Nyaman
+27.1,58.9,79,Nyaman
+38.8,82.1,681,Buruk
+24.9,51.9,423,Kurang Nyaman
+30.1,69.2,386,Kurang Nyaman
+30.5,72.1,952,Buruk
+25.6,43.8,286,Nyaman
+17.9,31.6,503,Kurang Nyaman
+24.9,48.6,628,Kurang Nyaman
+25.8,62.2,96,Nyaman
+30.2,44.6,243,Kurang Nyaman
+24.6,62.6,309,Nyaman
+23.0,58.3,154,Nyaman
+21.6,42.9,374,Kurang Nyaman
+26.1,57.1,177,Nyaman
+29.4,69.0,490,Kurang Nyaman
+29.4,74.5,534,Kurang Nyaman
+29.2,22.3,268,Buruk
+23.4,53.4,299,Nyaman
+29.1,66.0,518,Kurang Nyaman
+29.6,46.3,280,Kurang Nyaman
+26.1,72.9,93,Kurang Nyaman
+20.8,46.3,817,Buruk
+26.9,61.5,232,Nyaman
+31.1,67.9,908,Buruk
+27.5,65.3,266,Kurang Nyaman
+21.5,62.5,318,Nyaman
+27.2,61.2,177,Nyaman
+31.6,35.0,398,Kurang Nyaman
+29.9,79.5,421,Kurang Nyaman
+26.4,54.0,609,Kurang Nyaman
+26.4,61.4,480,Kurang Nyaman
+28.7,53.0,324,Kurang Nyaman
+42.8,82.5,884,Buruk
+24.4,48.6,172,Nyaman
+26.5,47.3,212,Nyaman
+32.2,77.6,490,Kurang Nyaman
+17.2,33.1,558,Kurang Nyaman
+44.0,20.0,673,Buruk
+21.8,44.2,284,Nyaman
+25.9,45.9,775,Buruk
+19.0,33.5,595,Kurang Nyaman
+39.9,32.3,851,Buruk
+34.2,36.9,129,Buruk
+17.9,49.4,180,Kurang Nyaman
+23.3,51.6,154,Nyaman
+24.4,42.2,331,Nyaman
+23.0,60.4,290,Nyaman
+31.3,84.3,211,Buruk
+43.9,56.0,571,Buruk
+44.0,58.6,340,Buruk
+31.4,56.6,310,Kurang Nyaman
+29.4,46.7,738,Buruk
+24.0,56.6,313,Nyaman
+25.8,41.7,73,Nyaman
+40.9,62.5,545,Buruk
+23.1,47.7,226,Nyaman
+24.8,49.3,968,Buruk
+32.2,50.7,280,Kurang Nyaman
+22.7,48.5,558,Kurang Nyaman
+39.3,42.3,265,Buruk
+30.7,63.7,781,Buruk
+26.9,94.1,569,Buruk
+28.8,30.2,524,Kurang Nyaman
+34.6,83.7,918,Buruk
+21.8,56.4,306,Nyaman
+25.4,27.7,154,Kurang Nyaman
+22.7,49.5,193,Nyaman
+22.4,51.2,157,Nyaman
+25.1,60.4,317,Nyaman
+42.3,86.3,772,Buruk
+25.0,46.8,292,Nyaman
+21.8,59.9,161,Nyaman
+21.0,74.0,154,Kurang Nyaman
+30.4,68.1,979,Buruk
+23.4,53.0,279,Nyaman
+34.3,63.8,341,Buruk
+42.8,20.1,939,Buruk
+23.2,62.2,371,Kurang Nyaman
+42.5,81.0,789,Buruk
+24.9,61.4,580,Kurang Nyaman
+40.7,88.8,825,Buruk
+43.3,49.3,561,Buruk
+22.4,60.6,872,Buruk
+43.3,68.5,413,Buruk
+42.1,91.5,786,Buruk
+22.4,31.9,251,Kurang Nyaman
+23.4,57.2,83,Nyaman
+32.5,37.4,546,Kurang Nyaman
+44.1,71.8,509,Buruk
+32.3,70.1,608,Kurang Nyaman
+43.4,76.9,550,Buruk
+27.8,79.2,619,Kurang Nyaman
+28.4,78.2,371,Kurang Nyaman
+22.1,53.7,109,Nyaman
+43.3,81.5,669,Buruk
+29.5,44.1,51,Kurang Nyaman
+22.6,79.4,945,Buruk
+26.7,81.8,105,Buruk
+24.3,59.7,223,Nyaman
+29.2,60.6,152,Kurang Nyaman
+23.2,80.6,448,Buruk
+26.2,54.5,888,Buruk
+26.7,61.8,311,Nyaman
+22.7,60.6,246,Nyaman
+23.5,40.2,314,Nyaman
+36.6,85.4,662,Buruk
+25.2,49.4,298,Nyaman
+40.2,90.8,754,Buruk
+28.7,60.6,882,Buruk
+24.9,61.8,186,Nyaman
+27.9,42.0,668,Buruk
+26.7,28.8,227,Buruk
+27.1,65.5,806,Buruk
+21.2,52.5,323,Nyaman
+23.1,58.1,284,Nyaman
+28.9,62.2,489,Kurang Nyaman
+24.2,94.5,584,Buruk
+27.6,68.1,476,Kurang Nyaman
+32.7,82.7,744,Buruk
+23.4,39.7,664,Kurang Nyaman
+25.0,61.7,306,Nyaman
+27.3,81.1,324,Buruk
+22.1,54.9,275,Nyaman
+26.7,53.0,228,Nyaman
+27.0,53.9,306,Nyaman
+26.8,62.9,522,Kurang Nyaman
+35.8,20.9,936,Buruk
+33.4,86.8,744,Buruk
+30.3,44.1,119,Kurang Nyaman
+31.7,77.1,567,Kurang Nyaman
+21.1,38.7,297,Nyaman
+21.8,20.0,546,Buruk
+42.5,72.9,478,Buruk
+24.9,43.6,98,Nyaman
+21.8,40.9,298,Nyaman
+31.7,39.3,623,Kurang Nyaman
+33.0,81.3,870,Buruk
+23.4,41.8,391,Kurang Nyaman
+22.9,54.7,329,Nyaman
+26.2,42.7,253,Nyaman
+28.9,72.3,666,Buruk
+41.0,78.6,212,Buruk
+19.6,43.5,278,Kurang Nyaman
+23.0,56.4,292,Nyaman
+27.3,71.5,217,Kurang Nyaman
+19.1,32.5,430,Kurang Nyaman
+26.7,45.0,98,Nyaman
+27.7,77.6,336,Kurang Nyaman
+26.1,60.9,326,Nyaman
+23.4,46.6,204,Nyaman
+30.9,20.6,231,Buruk
+26.0,49.6,259,Nyaman
+23.1,63.3,310,Nyaman
+43.4,70.6,485,Buruk
+22.2,45.1,304,Nyaman
+27.9,78.4,380,Kurang Nyaman
+23.8,54.7,125,Nyaman
+35.1,90.4,687,Buruk
+35.3,93.1,825,Buruk
+25.8,57.2,766,Buruk
+25.7,45.2,89,Nyaman
+26.5,83.9,306,Buruk
+30.0,74.1,417,Kurang Nyaman
+26.4,58.2,70,Nyaman
+23.9,50.8,637,Kurang Nyaman
+27.0,61.8,103,Nyaman
+26.9,62.5,235,Nyaman
+26.9,53.8,589,Kurang Nyaman
+38.2,81.7,910,Buruk
+31.2,34.2,409,Kurang Nyaman
+30.4,91.8,632,Buruk
+21.3,85.8,533,Buruk
+22.5,28.7,142,Buruk
+26.0,49.8,305,Nyaman
+27.1,43.2,660,Buruk
+35.3,67.5,147,Buruk
+23.1,58.0,435,Kurang Nyaman
+44.4,93.3,948,Buruk
+32.5,40.4,363,Buruk
+23.1,91.8,190,Buruk
+22.3,63.2,306,Nyaman
+21.7,49.4,370,Kurang Nyaman
+21.4,64.2,622,Kurang Nyaman
+27.4,80.5,388,Buruk
+16.6,30.7,407,Kurang Nyaman
+21.7,58.2,463,Kurang Nyaman
+26.7,56.8,504,Kurang Nyaman
+21.6,80.7,213,Buruk
+41.2,49.4,371,Buruk
+44.1,21.2,958,Buruk
+44.3,42.1,283,Buruk
+44.2,90.1,832,Buruk
+26.5,35.4,83,Kurang Nyaman
+25.6,55.0,482,Kurang Nyaman
+23.8,39.1,916,Buruk
+30.0,56.3,264,Kurang Nyaman
+22.9,51.5,534,Kurang Nyaman
+32.7,57.7,192,Kurang Nyaman
+22.6,59.4,900,Buruk
+33.4,78.2,333,Buruk
+37.6,48.4,445,Buruk
+32.3,58.3,199,Kurang Nyaman
+31.3,52.3,911,Buruk
+30.8,56.7,158,Kurang Nyaman
+33.3,47.1,434,Buruk
+26.5,73.0,101,Kurang Nyaman
+37.1,95.0,820,Buruk
+24.1,54.3,292,Nyaman
+24.2,49.1,117,Nyaman
+24.4,60.7,833,Buruk
+30.1,59.7,333,Kurang Nyaman
+34.1,35.6,399,Buruk
+21.0,70.1,116,Kurang Nyaman
+31.1,71.6,398,Kurang Nyaman
+32.3,77.6,511,Kurang Nyaman
+30.4,46.8,696,Buruk
+21.8,45.7,254,Nyaman
+23.5,52.6,157,Nyaman
+26.3,39.8,215,Kurang Nyaman
+31.4,69.8,532,Kurang Nyaman
+23.8,54.0,331,Nyaman
+24.7,64.7,337,Kurang Nyaman
+33.1,79.3,852,Buruk
+40.2,78.7,494,Buruk
+22.3,58.3,867,Buruk
+24.9,48.0,411,Kurang Nyaman
+19.6,56.4,257,Kurang Nyaman
+31.1,33.0,540,Kurang Nyaman
+23.4,41.0,555,Kurang Nyaman
+23.6,62.5,497,Kurang Nyaman
+21.4,63.4,64,Nyaman
+21.9,35.7,277,Kurang Nyaman
+26.5,45.3,338,Nyaman
+28.4,46.8,346,Kurang Nyaman
+28.3,47.0,796,Buruk
+22.4,40.5,666,Buruk
+31.0,77.4,547,Kurang Nyaman
+21.7,76.8,325,Kurang Nyaman
+25.1,44.9,112,Nyaman
+27.0,58.7,108,Nyaman
+28.0,45.2,729,Buruk
+21.9,43.0,64,Nyaman
+25.0,49.3,771,Buruk
+26.0,57.4,70,Nyaman
+26.2,57.6,273,Nyaman
+22.9,58.7,338,Nyaman
+25.8,52.7,278,Nyaman
+23.7,54.5,223,Nyaman
+17.1,47.2,273,Kurang Nyaman
+35.2,64.1,317,Buruk
+26.2,40.7,747,Buruk
+24.3,57.2,618,Kurang Nyaman
+27.5,44.0,704,Buruk
+22.3,25.1,224,Buruk
+31.3,63.4,269,Kurang Nyaman
+22.9,63.1,172,Nyaman
+22.3,55.5,304,Nyaman
+35.9,66.8,358,Buruk
+25.9,46.6,805,Buruk
+25.4,58.2,339,Nyaman
+22.9,55.7,212,Nyaman
+24.6,44.0,182,Nyaman
+27.3,77.1,145,Kurang Nyaman
+23.2,42.4,111,Nyaman
+21.3,39.5,124,Kurang Nyaman
+27.0,72.7,688,Buruk
+29.4,75.7,420,Kurang Nyaman
+25.5,59.8,199,Nyaman
+21.5,62.0,617,Kurang Nyaman
+24.4,55.0,109,Nyaman
+22.2,50.2,971,Buruk
+43.7,43.5,394,Buruk
+24.9,61.6,321,Nyaman
+42.5,22.4,951,Buruk
+21.4,38.8,92,Kurang Nyaman
+23.0,47.6,140,Nyaman
+17.6,42.4,454,Kurang Nyaman
+21.7,47.4,212,Nyaman
+25.1,45.9,229,Nyaman
+26.9,64.1,591,Kurang Nyaman
+20.5,59.1,304,Nyaman
+26.4,51.0,471,Kurang Nyaman
+30.8,63.8,697,Buruk
+28.0,41.4,291,Kurang Nyaman
+37.6,85.9,938,Buruk
+22.3,45.2,675,Buruk
+30.5,70.4,879,Buruk
+42.8,93.9,933,Buruk
+26.5,49.5,675,Buruk
+21.3,51.6,244,Nyaman
+27.1,42.9,200,Nyaman
+25.9,79.6,248,Kurang Nyaman
+28.1,40.8,115,Kurang Nyaman
+41.7,28.6,925,Buruk
+43.2,83.7,808,Buruk
+25.6,55.3,300,Nyaman
+28.8,21.6,172,Buruk
+29.1,71.6,588,Kurang Nyaman
+29.8,45.0,314,Kurang Nyaman
+23.0,27.4,299,Buruk
+27.2,77.7,345,Kurang Nyaman
+27.0,48.4,281,Nyaman
+22.5,54.2,318,Nyaman
+25.4,62.4,222,Nyaman
+18.0,43.9,97,Kurang Nyaman
+22.3,50.2,79,Nyaman
+29.9,81.1,271,Buruk
+23.2,50.0,261,Nyaman
+32.3,66.8,376,Kurang Nyaman
+24.9,59.2,285,Nyaman
+21.9,59.0,571,Kurang Nyaman
+26.3,47.3,662,Buruk
+32.1,66.6,558,Kurang Nyaman
+37.5,61.7,269,Buruk
+31.5,41.3,253,Kurang Nyaman
+33.3,26.7,889,Buruk
+21.7,47.8,473,Kurang Nyaman
+32.4,32.9,547,Kurang Nyaman
+22.7,44.5,289,Nyaman
+17.5,38.7,465,Kurang Nyaman
+25.6,53.5,562,Kurang Nyaman
+31.5,62.7,227,Kurang Nyaman
+29.2,45.8,777,Buruk
+22.6,52.7,342,Nyaman
+30.5,66.2,535,Kurang Nyaman
+20.7,74.1,271,Kurang Nyaman
+26.4,54.5,323,Nyaman
+22.1,59.2,61,Nyaman
+31.0,29.8,426,Buruk
+22.0,46.7,330,Nyaman
+38.6,45.7,343,Buruk
+26.1,43.6,168,Nyaman
+27.7,30.6,578,Kurang Nyaman
+40.3,46.8,323,Buruk
+26.1,61.9,322,Nyaman
+25.2,31.5,106,Kurang Nyaman
+44.5,90.7,965,Buruk
+23.8,52.6,218,Nyaman
+26.3,69.6,337,Kurang Nyaman
+30.4,88.3,340,Buruk
+23.7,59.7,99,Nyaman
+31.1,67.3,415,Kurang Nyaman
+30.7,55.9,933,Buruk
+44.2,90.6,807,Buruk
+25.1,47.5,127,Nyaman
+41.4,22.7,993,Buruk
+23.4,44.8,263,Nyaman
+33.6,65.4,201,Buruk
+23.1,50.4,268,Nyaman
+26.7,49.8,196,Nyaman
+29.6,61.1,857,Buruk
+29.1,40.4,740,Buruk
+28.1,45.8,874,Buruk
+26.8,91.3,204,Buruk
+28.6,74.0,513,Kurang Nyaman
+44.3,94.1,683,Buruk
+24.2,74.4,658,Buruk
