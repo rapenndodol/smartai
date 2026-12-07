@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dashboard monitoring real-time Smart Environment berbasis AI." />
+  <title>Smart Environment Dashboard</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+
+  <style>
+    :root {
+      color-scheme: light;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid rgba(226, 232, 240, 0.9);
+      border-radius: 1.25rem;
+      box-shadow:
+        0 1px 2px rgba(15, 23, 42, 0.04),
+        0 18px 40px -28px rgba(15, 23, 42, 0.28);
+    }
+
+    .metric-card {
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .metric-card:hover {
+      transform: translateY(-2px);
+      box-shadow:
+        0 1px 2px rgba(15, 23, 42, 0.04),
+        0 24px 48px -26px rgba(15, 23, 42, 0.32);
+    }
+
+    .metric-icon {
+      display: grid;
+      place-items: center;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 1rem;
+      flex: none;
+    }
+
+    /* ---------- Status panel themes ---------- */
+    .status-panel {
+      --accent: #64748b;
+      --accent-soft: #f8fafc;
+      --accent-border: #e2e8f0;
+      --accent-glow: rgba(100, 116, 139, 0.18);
+    }
+
+    .status-panel[data-condition="Nyaman"] {
+      --accent: #059669;
+      --accent-soft: #ecfdf5;
+      --accent-border: #a7f3d0;
+      --accent-glow: rgba(5, 150, 105, 0.22);
+    }
+
+    .status-panel[data-condition="Kurang Nyaman"] {
+      --accent: #d97706;
+      --accent-soft: #fffbeb;
+      --accent-border: #fde68a;
+      --accent-glow: rgba(217, 119, 6, 0.24);
+    }
+
+    .status-panel[data-condition="Buruk"] {
+      --accent: #dc2626;
+      --accent-soft: #fef2f2;
+      --accent-border: #fecaca;
+      --accent-glow: rgba(220, 38, 38, 0.24);
+    }
+
+    .status-dot {
+      width: 0.8rem;
+      height: 0.8rem;
+      border-radius: 9999px;
+      flex: none;
+      background: var(--accent);
+      box-shadow: 0 0 0 6px var(--accent-glow);
+      animation: statusPulse 2.2s ease-in-out infinite;
+    }
+
+    @keyframes statusPulse {
+      0%, 100% { box-shadow: 0 0 0 5px var(--accent-glow); }
+      50% { box-shadow: 0 0 0 9px transparent; }
+    }
+
+    .condition-text {
+      color: var(--accent);
+      transition: color 250ms ease;
+    }
+
+    .confidence-bar {
+      background: var(--accent);
+      transition: width 500ms cubic-bezier(0.22, 1, 0.36, 1), background 250ms ease;
+    }
+
+    .recommendation {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      transition: background 250ms ease, border-color 250ms ease;
+    }
+
+    .recommendation-icon,
+    .recommendation-label {
+      color: var(--accent);
+    }
+
+    /* ---------- Chips & badges ---------- */
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      border-radius: 9999px;
+      border: 1px solid transparent;
+      padding: 0.34rem 0.68rem;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.035em;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .chip-neutral {
+      background: #f1f5f9;
+      border-color: #e2e8f0;
+      color: #475569;
+    }
+
+    .chip-success {
+      background: #ecfdf5;
+      border-color: #a7f3d0;
+      color: #047857;
+    }
+
+    .chip-warning {
+      background: #fffbeb;
+      border-color: #fde68a;
+      color: #b45309;
+    }
+
+    .chip-danger {
+      background: #fef2f2;
+      border-color: #fecaca;
+      color: #b91c1c;
+    }
+
+    .conn-live {
+      background: #ecfdf5;
+      border-color: #a7f3d0;
+      color: #047857;
+    }
+
+    .conn-waiting {
+      background: #fffbeb;
+      border-color: #fde68a;
+      color: #b45309;
+    }
+
+    .conn-offline {
+      background: #fef2f2;
+      border-color: #fecaca;
+      color: #b91c1c;
+    }
+
+    .conn-dot {
+      width: 0.42rem;
+      height: 0.42rem;
+      border-radius: 9999px;
+      background: currentColor;
+      flex: none;
+    }
+
+    .conn-live .conn-dot {
+      animation: livePulse 1.7s ease-out infinite;
+    }
+
+    @keyframes livePulse {
+      0% { box-shadow: 0 0 0 0 rgba(5, 150, 105, 0.45); }
+      70% { box-shadow: 0 0 0 6px rgba(5, 150, 105, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(5, 150, 105, 0); }
+    }
+
+    .led-dot {
+      width: 0.48rem;
+      height: 0.48rem;
+      border-radius: 9999px;
+      background: #94a3b8;
+      flex: none;
+    }
+
+    .led-green {
+      background: #22c55e;
+      box-shadow: 0 0 7px rgba(34, 197, 94, 0.85);
+    }
+
+    .led-yellow {
+      background: #f59e0b;
+      box-shadow: 0 0 7px rgba(245, 158, 11, 0.85);
+    }
+
+    .led-red {
+      background: #ef4444;
+      box-shadow: 0 0 7px rgba(239, 68, 68, 0.85);
+    }
+
+    .buzzer-active {
+      animation: buzzerPulse 1.6s ease-in-out infinite;
+    }
+
+    @keyframes buzzerPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.28); }
+      50% { box-shadow: 0 0 0 5px rgba(239, 68, 68, 0); }
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      border: 1px solid transparent;
+      border-radius: 9999px;
+      padding: 0.28rem 0.62rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      line-height: 1.1;
+      white-space: nowrap;
+    }
+
+    .badge::before {
+      content: "";
+      width: 0.36rem;
+      height: 0.36rem;
+      border-radius: 9999px;
+      background: currentColor;
+      opacity: 0.85;
+      flex: none;
+    }
+
+    .badge-nyaman {
+      background: #ecfdf5;
+      border-color: #a7f3d0;
+      color: #047857;
+    }
+
+    .badge-kurang {
+      background: #fffbeb;
+      border-color: #fde68a;
+      color: #b45309;
+    }
+
+    .badge-buruk {
+      background: #fef2f2;
+      border-color: #fecaca;
+      color: #b91c1c;
+    }
+
+    .badge-neutral {
+      background: #f1f5f9;
+      border-color: #e2e8f0;
+      color: #64748b;
+    }
+
+    /* ---------- Chart ---------- */
+    #trendChart {
+      position: absolute;
+      inset: 0;
+      width: 100% !important;
+      height: 100% !important;
+    }
+
+    .table-scroll::-webkit-scrollbar {
+      height: 8px;
+    }
+
+    .table-scroll::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen bg-slate-100 text-slate-800 antialiased">
+  <!-- Dekorasi latar -->
+  <div class="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
+    <div class="absolute -right-24 -top-32 h-96 w-96 rounded-full bg-emerald-200/40 blur-3xl"></div>
+    <div class="absolute -left-32 top-1/3 h-96 w-96 rounded-full bg-sky-200/40 blur-3xl"></div>
+    <div class="absolute bottom-0 right-1/4 h-72 w-72 rounded-full bg-violet-200/30 blur-3xl"></div>
+  </div>
+
+  <div class="relative mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
+    <!-- ================= HEADER ================= -->
+    <header class="mb-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between lg:mb-8">
+      <div class="flex items-center gap-3.5">
+        <div class="grid h-12 w-12 flex-none place-items-center rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white shadow-lg shadow-emerald-500/25">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5h2.25l2.25-6 3 12 2.25-7.5h2.25l1.5 3h3" />
+          </svg>
+        </div>
+        <div>
+          <h1 class="text-xl font-extrabold tracking-tight text-slate-900 sm:text-2xl">
+            Smart Environment
+          </h1>
+          <p class="mt-0.5 text-sm text-slate-500">
+            Real-time IoT monitoring &amp; AI room classification
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3 sm:justify-end">
+        <div id="connectionPill" class="chip conn-waiting" role="status" aria-live="polite">
+          <span class="conn-dot"></span>
+          <span id="connectionText">MENUNGGU DATA</span>
+        </div>
+        <div class="text-right">
+          <p class="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+            Sinkron terakhir
+          </p>
+          <p id="lastSync" class="text-sm font-semibold tabular-nums text-slate-700">--:--:--</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= METRIC CARDS ================= -->
+    <section class="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-3 lg:gap-6" aria-label="Metrik sensor utama">
+      <!-- Suhu -->
+      <article class="card metric-card p-5 sm:p-6">
+        <div class="flex items-start justify-between gap-4">
+          <div class="min-w-0">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Suhu Ruangan</p>
+            <div class="mt-3 flex items-end gap-1.5">
+              <span id="temperatureValue" class="text-3xl font-extrabold tracking-tight tabular-nums text-slate-900 sm:text-4xl">--</span>
+              <span class="mb-1 text-sm font-semibold text-slate-400">°C</span>
+            </div>
+          </div>
+          <div class="metric-icon bg-orange-50 text-orange-500">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3.75a2.25 2.25 0 0 0-2.25 2.25v7.06a4.5 4.5 0 1 0 4.5 0V6A2.25 2.25 0 0 0 12 3.75Z" />
+              <path stroke-linecap="round" d="M12 9.75v5.25" />
+            </svg>
+          </div>
+        </div>
+        <div class="mt-4 flex items-center justify-between gap-3 border-t border-slate-100 pt-3">
+          <span class="text-[11px] font-medium text-slate-400">vs pembacaan sebelumnya</span>
+          <span id="temperatureDelta" class="text-xs font-bold tabular-nums text-slate-500">—</span>
+        </div>
+      </article>
+
+      <!-- Kelembapan -->
+      <article class="card metric-card p-5 sm:p-6">
+        <div class="flex items-start justify-between gap-4">
+          <div class="min-w-0">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Kelembapan</p>
+            <div class="mt-3 flex items-end gap-1.5">
+              <span id="humidityValue" class="text-3xl font-extrabold tracking-tight tabular-nums text-slate-900 sm:text-4xl">--</span>
+              <span class="mb-1 text-sm font-semibold text-slate-400">%</span>
+            </div>
+          </div>
+          <div class="metric-icon bg-sky-50 text-sky-500">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3.75S6.75 9.28 6.75 13.5a5.25 5.25 0 0 0 10.5 0C17.25 9.28 12 3.75 12 3.75Z" />
+            </svg>
+          </div>
+        </div>
+        <div class="mt-4 flex items-center justify-between gap-3 border-t border-slate-100 pt-3">
+          <span class="text-[11px] font-medium text-slate-400">vs pembacaan sebelumnya</span>
+          <span id="humidityDelta" class="text-xs font-bold tabular-nums text-slate-500">—</span>
+        </div>
+      </article>
+
+      <!-- Kualitas Udara -->
+      <article class="card metric-card p-5 sm:p-6">
+        <div class="flex items-start justify-between gap-4">
+          <div class="min-w-0">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Kualitas Udara</p>
+            <div class="mt-3 flex items-end gap-1.5">
+              <span id="airQualityValue" class="text-3xl font-extrabold tracking-tight tabular-nums text-slate-900 sm:text-4xl">--</span>
+              <span class="mb-1 text-sm font-semibold text-slate-400">ppm</span>
+            </div>
+          </div>
+          <div class="metric-icon bg-violet-50 text-violet-500">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 8.25h10.5a2.25 2.25 0 1 0-2.25-2.25" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 12h14.25a2.25 2.25 0 1 1-2.25 2.25" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 15.75h7.5a2.25 2.25 0 1 1-2.25 2.25" />
+            </svg>
+          </div>
+        </div>
+        <div class="mt-4 flex items-center justify-between gap-3 border-t border-slate-100 pt-3">
+          <span class="text-[11px] font-medium text-slate-400">vs pembacaan sebelumnya</span>
+          <span id="airQualityDelta" class="text-xs font-bold tabular-nums text-slate-500">—</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- ================= STATUS + CHART ================= -->
+    <section class="mb-6 grid grid-cols-1 gap-6 xl:grid-cols-3" aria-label="Status ruangan dan tren sensor">
+      <!-- Status & rekomendasi -->
+      <article id="statusPanel" class="card status-panel flex flex-col p-5 sm:p-6" data-condition="waiting" aria-live="polite">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <h2 class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Status Ruangan</h2>
+            <p class="mt-0.5 text-[11px] font-medium text-slate-400">AI Classification</p>
+          </div>
+          <span id="ledChip" class="chip chip-neutral">
+            <span id="ledDot" class="led-dot"></span>
+            <span id="ledText">LED --</span>
+          </span>
+        </div>
+
+        <div class="mt-6">
+          <div class="flex items-center gap-3">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="conditionText" class="condition-text text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl">
+              Menunggu Data
+            </span>
+          </div>
+          <p class="mt-2 text-xs leading-relaxed text-slate-500">
+            Klasifikasi AI berdasarkan suhu, kelembapan, dan kualitas udara.
+          </p>
+        </div>
+
+        <div class="mt-6">
+          <div class="flex items-center justify-between gap-3">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Tingkat Keyakinan</span>
+            <span id="confidenceText" class="text-sm font-extrabold tabular-nums text-slate-700">--</span>
+          </div>
+          <div class="mt-2 h-2.5 w-full overflow-hidden rounded-full bg-slate-100">
+            <div id="confidenceBar" class="confidence-bar h-full w-0 rounded-full"></div>
+          </div>
+        </div>
+
+        <div class="mt-6 flex flex-wrap items-center gap-2">
+          <span id="buzzerChip" class="chip chip-neutral">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14.25 18.75a2.25 2.25 0 1 1-4.5 0M18 9.75a6 6 0 1 0-12 0c0 3-1.5 4.5-1.5 4.5h15s-1.5-1.5-1.5-4.5Z" />
+            </svg>
+            <span id="buzzerText">Buzzer --</span>
+          </span>
+          <span class="chip chip-neutral">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l3.75 2.25M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z" />
+            </svg>
+            <span id="readingTimeText">--:--:--</span>
+          </span>
+        </div>
+
+        <div class="recommendation mt-6 flex gap-3 rounded-xl border p-4">
+          <div class="recommendation-icon mt-0.5 flex-none">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.45 1.1 1.05 1.35 1.8l.15.4h4.2l.15-.4c.25-.75.75-1.35 1.35-1.8A6 6 0 0 0 12 3Z" />
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <p class="recommendation-label text-[10px] font-bold uppercase tracking-wider">Rekomendasi Tindakan</p>
+            <p id="recommendationText" class="mt-1.5 text-sm leading-relaxed text-slate-600">
+              Menunggu data sensor dari perangkat ESP32. Pastikan simulasi mengirim data ke endpoint <span class="font-semibold">POST /predict</span>.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Grafik tren -->
+      <article class="card p-5 sm:p-6 xl:col-span-2">
+        <div class="mb-4 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h2 class="text-base font-extrabold tracking-tight text-slate-900">Tren Real-Time</h2>
+            <p class="mt-0.5 text-xs text-slate-400">20 pembacaan sensor terakhir</p>
+          </div>
+          <span id="chartCountChip" class="chip chip-neutral self-start sm:self-auto">0 / 20 data</span>
+        </div>
+
+        <div class="relative h-72 sm:h-80">
+          <canvas id="trendChart" role="img" aria-label="Grafik tren suhu, kelembapan, dan kualitas udara"></canvas>
+          <div id="chartEmpty" class="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-2 text-center">
+            <div class="grid h-11 w-11 place-items-center rounded-full bg-slate-100 text-slate-400">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 19.5 9 12l3.75 3.75L21 5.25" />
+              </svg>
+            </div>
+            <p class="text-sm font-semibold text-slate-400">Menunggu data sensor</p>
+            <p class="text-xs text-slate-400">Grafik akan muncul setelah ESP32 mengirim data.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ================= TABEL RIWAYAT ================= -->
+    <section class="card overflow-hidden" aria-label="Riwayat pembacaan sensor">
+      <div class="flex flex-col gap-2 border-b border-slate-100 p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+        <div>
+          <h2 class="text-base font-extrabold tracking-tight text-slate-900">Log Riwayat</h2>
+          <p class="mt-0.5 text-xs text-slate-400">10 pembacaan terbaru dari total maksimal 20 data</p>
+        </div>
+        <span id="historyCount" class="chip chip-neutral self-start sm:self-auto">0 data</span>
+      </div>
+
+      <div class="table-scroll overflow-x-auto">
+        <table class="w-full min-w-[760px] text-left text-sm">
+          <thead class="bg-slate-50/80 text-[10px] font-bold uppercase tracking-wider text-slate-400">
+            <tr>
+              <th scope="col" class="px-5 py-3.5 sm:px-6">Waktu</th>
+              <th scope="col" class="px-5 py-3.5 text-right sm:px-6">Suhu</th>
+              <th scope="col" class="px-5 py-3.5 text-right sm:px-6">Kelembapan</th>
+              <th scope="col" class="px-5 py-3.5 text-right sm:px-6">Kualitas Udara</th>
+              <th scope="col" class="px-5 py-3.5 text-center sm:px-6">Kondisi AI</th>
+              <th scope="col" class="px-5 py-3.5 text-right sm:px-6">Confidence</th>
+            </tr>
+          </thead>
+          <tbody id="historyBody" class="divide-y divide-slate-100">
+            <tr>
+              <td colspan="6" class="px-6 py-12 text-center">
+                <p class="text-sm font-semibold text-slate-400">Belum ada data pembacaan</p>
+                <p class="mt-1 text-xs text-slate-400">Riwayat akan tampil setelah data pertama diterima.</p>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="mt-6 flex flex-col items-center justify-between gap-2 text-[11px] text-slate-400 sm:flex-row">
+      <p>Smart Environment Dashboard · FastAPI + Random Forest + Chart.js</p>
+      <p class="flex items-center gap-2">
+        <span class="inline-block h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+        Auto-refresh setiap 2 detik
+        <span class="text-slate-300">·</span>
+        <a href="/docs" target="_blank" rel="noopener" class="font-semibold text-slate-500 underline decoration-slate-300 underline-offset-2 hover:text-emerald-600">
+          API Docs
+        </a>
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    "use strict";
+
+    const POLL_INTERVAL_MS = 2000;
+    const MAX_HISTORY = 20;
+    const REQUEST_TIMEOUT_MS = 4000;
+
+    const CONDITION_BADGE = {
+      "Nyaman": "badge-nyaman",
+      "Kurang Nyaman": "badge-kurang",
+      "Buruk": "badge-buruk",
+    };
+
+    const LED_CLASS = {
+      GREEN: "led-green",
+      YELLOW: "led-yellow",
+      RED: "led-red",
+    };
+
+    const LED_CHIP = {
+      GREEN: "chip-success",
+      YELLOW: "chip-warning",
+      RED: "chip-danger",
+    };
+
+    const $ = (id) => document.getElementById(id);
+
+    const elements = {
+      connectionPill: $("connectionPill"),
+      connectionText: $("connectionText"),
+      lastSync: $("lastSync"),
+      temperatureValue: $("temperatureValue"),
+      humidityValue: $("humidityValue"),
+      airQualityValue: $("airQualityValue"),
+      temperatureDelta: $("temperatureDelta"),
+      humidityDelta: $("humidityDelta"),
+      airQualityDelta: $("airQualityDelta"),
+      statusPanel: $("statusPanel"),
+      conditionText: $("conditionText"),
+      confidenceText: $("confidenceText"),
+      confidenceBar: $("confidenceBar"),
+      ledChip: $("ledChip"),
+      ledDot: $("ledDot"),
+      ledText: $("ledText"),
+      buzzerChip: $("buzzerChip"),
+      buzzerText: $("buzzerText"),
+      readingTimeText: $("readingTimeText"),
+      recommendationText: $("recommendationText"),
+      chartCountChip: $("chartCountChip"),
+      historyCount: $("historyCount"),
+      historyBody: $("historyBody"),
+      chartEmpty: $("chartEmpty"),
+    };
+
+    let trendChart = null;
+    let isFetching = false;
+    let lastDataSignature = "";
+
+    /* ------------------------------------------------------------------ */
+    /* Utility                                                             */
+    /* ------------------------------------------------------------------ */
+    function escapeHtml(value) {
+      return String(value).replace(/[&<>"']/g, (character) => {
+        const map = {
+          "&": "&amp;",
+          "<": "&lt;",
+          ">": "&gt;",
+          '"': "&quot;",
+          "'": "&#039;",
+        };
+        return map[character];
+      });
+    }
+
+    function toNumber(value) {
+      const number = Number(value);
+      return Number.isFinite(number) ? number : null;
+    }
+
+    function formatNumber(value, decimals) {
+      const number = toNumber(value);
+      if (number === null) return "--";
+      return number.toLocaleString("id-ID", {
+        minimumFractionDigits: decimals,
+        maximumFractionDigits: decimals,
+      });
+    }
+
+    function formatTime(date) {
+      const pad = (value) => String(value).padStart(2, "0");
+      return pad(date.getHours()) + ":" + pad(date.getMinutes()) + ":" + pad(date.getSeconds());
+    }
+
+    function setChipKind(element, kind) {
+      element.className = "chip " + kind;
+    }
+
+    function setConnection(state) {
+      const labels = {
+        live: "LIVE",
+        waiting: "MENUNGGU DATA",
+        offline: "OFFLINE",
+      };
+
+      elements.connectionPill.className = "chip conn-" + state;
+      elements.connectionText.textContent = labels[state] || "OFFLINE";
+
+      if (state === "offline") {
+        elements.lastSync.textContent = "Gagal terhubung";
+      }
+    }
+
+    /* ------------------------------------------------------------------ */
+    /* Chart.js                                                            */
+    /* ------------------------------------------------------------------ */
+    function initChart() {
+      const canvas = $("trendChart");
+      const context = canvas.getContext("2d");
+
+      const temperatureFill = context.createLinearGradient(0, 0, 0, 340);
+      temperatureFill.addColorStop(0, "rgba(249, 115, 22, 0.20)");
+      temperatureFill.addColorStop(1, "rgba(249, 115, 22, 0.00)");
+
+      trendChart = new Chart(context, {
+        type: "line",
+        data: {
+          labels: [],
+          datasets: [
+            {
+              label: "Suhu (°C)",
+              data: [],
+              borderColor: "#f97316",
+              backgroundColor: temperatureFill,
+              fill: true,
+              tension: 0.35,
+              borderWidth: 2.5,
+              pointRadius: 2,
+              pointHoverRadius: 5,
+              pointBackgroundColor: "#ffffff",
+              pointBorderColor: "#f97316",
+              pointBorderWidth: 2,
+              yAxisID: "y",
+            },
+            {
+              label: "Kelembapan (%)",
+              data: [],
+              borderColor: "#0ea5e9",
+              backgroundColor: "transparent",
+              fill: false,
+              tension: 0.35,
+              borderWidth: 2.5,
+              pointRadius: 2,
+              pointHoverRadius: 5,
+              pointBackgroundColor: "#ffffff",
+              pointBorderColor: "#0ea5e9",
+              pointBorderWidth: 2,
+              yAxisID: "y",
+            },
+            {
+              label: "Kualitas Udara (ppm)",
+              data: [],
+              borderColor: "#8b5cf6",
+              backgroundColor: "transparent",
+              fill: false,
+              tension: 0.35,
+              borderWidth: 2.5,
+              pointRadius: 2,
+              pointHoverRadius: 5,
+              pointBackgroundColor: "#ffffff",
+              pointBorderColor: "#8b5cf6",
+              pointBorderWidth: 2,
+              yAxisID: "y1",
+            },
+          ],
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { mode: "index", intersect: false },
+          animation: { duration: 350 },
+          plugins: {
+            legend: {
+              position: "top",
+              align: "end",
+              labels: {
+                usePointStyle: true,
+                pointStyle: "circle",
+                boxWidth: 6,
+                boxHeight: 6,
+                padding: 16,
+                color: "#475569",
+                font: { family: "Inter", size: 11, weight: "600" },
+              },
+            },
+            tooltip: {
+              backgroundColor: "rgba(15, 23, 42, 0.94)",
+              titleFont: { family: "Inter", size: 12, weight: "600" },
+              bodyFont: { family: "Inter", size: 12 },
+              padding: 10,
+              cornerRadius: 8,
+              usePointStyle: true,
+              callbacks: {
+                label: (context) => {
+                  const decimals = context.datasetIndex === 2 ? 0 : 1;
+                  return " " + context.dataset.label + ": " + formatNumber(context.parsed.y, decimals);
+                },
+              },
+            },
+          },
+          scales: {
+            x: {
+              grid: { display: false },
+              border: { display: false },
+              ticks: {
+                color: "#94a3b8",
+                font: { family: "Inter", size: 10 },
+                maxRotation: 0,
+                autoSkip: true,
+                maxTicksLimit: 10,
+              },
+            },
+            y: {
+              beginAtZero: false,
+              grid: { color: "rgba(226, 232, 240, 0.75)" },
+              border: { display: false },
+              ticks: {
+                color: "#94a3b8",
+                font: { family: "Inter", size: 10 },
+              },
+              title: {
+                display: true,
+                text: "Suhu (°C) / RH (%)",
+                color: "#94a3b8",
+                font: { family: "Inter", size: 10, weight: "600" },
+              },
+            },
+            y1: {
+              position: "right",
+              beginAtZero: true,
+              grid: { drawOnChartArea: false },
+              border: { display: false },
+              ticks: {
+                color: "#94a3b8",
+                font: { family: "Inter", size: 10 },
+              },
+              title: {
+                display: true,
+                text: "PPM",
+                color: "#94a3b8",
+                font: { family: "Inter", size: 10, weight: "600" },
+              },
+            },
+          },
+        },
+      });
+    }
+
+    function updateChart(history) {
+      if (!trendChart) return;
+
+      trendChart.data.labels = history.map((item) => item.timestamp || "");
+      trendChart.data.datasets[0].data = history.map((item) => toNumber(item.temperature));
+      trendChart.data.datasets[1].data = history.map((item) => toNumber(item.humidity));
+      trendChart.data.datasets[2].data = history.map((item) => toNumber(item.air_quality_ppm));
+      trendChart.update("none");
+
+      elements.chartEmpty.classList.toggle("hidden", history.length > 0);
+      elements.chartCountChip.textContent = history.length + " / " + MAX_HISTORY + " data";
+    }
+
+    /* ------------------------------------------------------------------ */
+    /* Render helpers                                                      */
+    /* ------------------------------------------------------------------ */
+    function updateDelta(element, current, previous, decimals, unit) {
+      const currentValue = toNumber(current);
+      const previousValue = toNumber(previous);
+
+      if (currentValue === null || previousValue === null) {
+        element.textContent = "—";
+        return;
+      }
+
+      const difference = currentValue - previousValue;
+      const threshold = decimals === 0 ? 0.5 : 0.05;
+
+      if (Math.abs(difference) < threshold) {
+        element.textContent = "stabil";
+        return;
+      }
+
+      const arrow = difference > 0 ? "▲" : "▼";
+      element.textContent =
+        arrow + " " + formatNumber(Math.abs(difference), decimals) + " " + unit;
+    }
+
+    function renderMetrics(latest, history) {
+      elements.temperatureValue.textContent = formatNumber(latest.temperature, 1);
+      elements.humidityValue.textContent = formatNumber(latest.humidity, 1);
+      elements.airQualityValue.textContent = formatNumber(latest.air_quality_ppm, 0);
+
+      const previous = history.length > 1 ? history[history.length - 2] : null;
+      updateDelta(elements.temperatureDelta, latest.temperature, previous?.temperature, 1, "°C");
+      updateDelta(elements.humidityDelta, latest.humidity, previous?.humidity, 1, "%");
+      updateDelta(elements.airQualityDelta, latest.air_quality_ppm, previous?.air_quality_ppm, 0, "ppm");
+    }
+
+    function renderStatus(latest) {
+      const condition = CONDITION_BADGE[latest.condition] ? latest.condition : "waiting";
+      elements.statusPanel.dataset.condition = condition;
+
+      elements.conditionText.textContent = latest.condition || "Tidak Diketahui";
+
+      const confidence = Math.min(Math.max(toNumber(latest.confidence) ?? 0, 0), 100);
+      elements.confidenceText.textContent = formatNumber(confidence, 1) + "%";
+      elements.confidenceBar.style.width = confidence + "%";
+
+      const ledStatus = String(latest.led_status || "").toUpperCase();
+      elements.ledDot.className = "led-dot " + (LED_CLASS[ledStatus] || "");
+      elements.ledText.textContent = "LED " + (ledStatus || "--");
+      setChipKind(elements.ledChip, LED_CHIP[ledStatus] || "chip-neutral");
+
+      const buzzerActive = Boolean(latest.buzzer);
+      setChipKind(elements.buzzerChip, buzzerActive ? "chip-danger" : "chip-neutral");
+      elements.buzzerChip.classList.toggle("buzzer-active", buzzerActive);
+      elements.buzzerText.textContent = buzzerActive ? "Buzzer Aktif" : "Buzzer Mati";
+
+      elements.readingTimeText.textContent = latest.timestamp || "--:--:--";
+      elements.recommendationText.textContent =
+        latest.recommendation || "Tidak ada rekomendasi untuk kondisi ini.";
+    }
+
+    function renderTable(history) {
+      elements.historyCount.textContent = history.length + " data";
+
+      if (!history.length) {
+        elements.historyBody.innerHTML =
+          '<tr><td colspan="6" class="px-6 py-12 text-center">' +
+          '<p class="text-sm font-semibold text-slate-400">Belum ada data pembacaan</p>' +
+          '<p class="mt-1 text-xs text-slate-400">Riwayat akan tampil setelah data pertama diterima.</p>' +
+          "</td></tr>";
+        return;
+      }
+
+      const rows = history.slice(-10).reverse();
+
+      elements.historyBody.innerHTML = rows
+        .map((item) => {
+          const condition = String(item.condition || "-");
+          const badgeClass = CONDITION_BADGE[condition] || "badge-neutral";
+
+          return (
+            '<tr class="transition-colors hover:bg-slate-50/80">' +
+            '<td class="whitespace-nowrap px-5 py-3.5 font-semibold tabular-nums text-slate-700 sm:px-6">' +
+            escapeHtml(item.timestamp || "--:--:--") +
+            "</td>" +
+            '<td class="whitespace-nowrap px-5 py-3.5 text-right tabular-nums text-slate-600 sm:px-6">' +
+            formatNumber(item.temperature, 1) +
+            ' <span class="text-[11px] text-slate-400">°C</span></td>' +
+            '<td class="whitespace-nowrap px-5 py-3.5 text-right tabular-nums text-slate-600 sm:px-6">' +
+            formatNumber(item.humidity, 1) +
+            ' <span class="text-[11px] text-slate-400">%</span></td>' +
+            '<td class="whitespace-nowrap px-5 py-3.5 text-right tabular-nums text-slate-600 sm:px-6">' +
+            formatNumber(item.air_quality_ppm, 0) +
+            ' <span class="text-[11px] text-slate-400">ppm</span></td>' +
+            '<td class="whitespace-nowrap px-5 py-3.5 text-center sm:px-6">' +
+            '<span class="badge ' + badgeClass + '">' + escapeHtml(condition) + "</span>" +
+            "</td>" +
+            '<td class="whitespace-nowrap px-5 py-3.5 text-right font-bold tabular-nums text-slate-700 sm:px-6">' +
+            formatNumber(item.confidence, 1) +
+            "%</td>" +
+            "</tr>"
+          );
+        })
+        .join("");
+    }
+
+    function renderWaiting() {
+      lastDataSignature = "";
+
+      elements.temperatureValue.textContent = "--";
+      elements.humidityValue.textContent = "--";
+      elements.airQualityValue.textContent = "--";
+      elements.temperatureDelta.textContent = "—";
+      elements.humidityDelta.textContent = "—";
+      elements.airQualityDelta.textContent = "—";
+
+      elements.statusPanel.dataset.condition = "waiting";
+      elements.conditionText.textContent = "Menunggu Data";
+      elements.confidenceText.textContent = "--";
+      elements.confidenceBar.style.width = "0%";
+      elements.ledDot.className = "led-dot";
+      elements.ledText.textContent = "LED --";
+      setChipKind(elements.ledChip, "chip-neutral");
+      setChipKind(elements.buzzerChip, "chip-neutral");
+      elements.buzzerChip.classList.remove("buzzer-active");
+      elements.buzzerText.textContent = "Buzzer --";
+      elements.readingTimeText.textContent = "--:--:--";
+      elements.recommendationText.innerHTML =
+        'Menunggu data sensor dari perangkat ESP32. Pastikan simulasi mengirim data ke endpoint <span class="font-semibold">POST /predict</span>.';
+
+      updateChart([]);
+      renderTable([]);
+      elements.lastSync.textContent = "--:--:--";
+      setConnection("waiting");
+    }
+
+    function renderData(payload) {
+      const history = Array.isArray(payload.history)
+        ? payload.history.slice(-MAX_HISTORY)
+        : [];
+      const latest = payload.data || history[history.length - 1];
+
+      if (!latest) {
+        renderWaiting();
+        return;
+      }
+
+      if (!history.length) history.push(latest);
+
+      renderMetrics(latest, history);
+      renderStatus(latest);
+
+      const signature = [
+        history.length,
+        latest.timestamp,
+        latest.temperature,
+        latest.humidity,
+        latest.air_quality_ppm,
+        latest.condition,
+        latest.confidence,
+      ].join("|");
+
+      if (signature !== lastDataSignature) {
+        lastDataSignature = signature;
+        updateChart(history);
+        renderTable(history);
+      }
+
+      elements.lastSync.textContent = formatTime(new Date());
+      setConnection("live");
+    }
+
+    /* ------------------------------------------------------------------ */
+    /* Polling /latest                                                     */
+    /* ------------------------------------------------------------------ */
+    async function refreshLatest() {
+      if (isFetching) return;
+      isFetching = true;
+
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
+
+      try {
+        const response = await fetch("/latest?t=" + Date.now(), {
+          cache: "no-store",
+          signal: controller.signal,
+        });
+
+        if (!response.ok) {
+          throw new Error("HTTP " + response.status);
+        }
+
+        const payload = await response.json();
+
+        if (payload.status === "waiting" || !payload.data) {
+          renderWaiting();
+        } else {
+          renderData(payload);
+        }
+      } catch (error) {
+        console.error("Gagal mengambil data /latest:", error);
+        setConnection("offline");
+      } finally {
+        clearTimeout(timeoutId);
+        isFetching = false;
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      initChart();
+      refreshLatest();
+      setInterval(refreshLatest, POLL_INTERVAL_MS);
+
+      document.addEventListener("visibilitychange", () => {
+        if (!document.hidden) refreshLatest();
+      });
+    });
+  </script>
+</body>
+</html>
